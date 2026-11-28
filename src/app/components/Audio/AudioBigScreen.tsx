@@ -44,7 +44,7 @@ export default function AudioBigScreen({
   translations,
 }: Props) {
   return (
-    <figure className='hidden md:flex items-center bg-yellow-200 rounded-md w-fit my-2 py-2 px-4'>
+    <figure className='hidden md:flex items-center border border-line bg-brass-tint rounded-md w-fit my-2 py-2 px-4'>
       <Button
         type='yellow'
         onClick={handlePlayButtonClick}
@@ -90,7 +90,7 @@ export default function AudioBigScreen({
         onChange={onChangeAudioTimeTracker}
         onMouseUp={handleMouseClickRelease}
         onKeyUp={handleKeyRelease}
-        className='accent-yellow-800 rounded focus:outline-4 focus:outline-yellow-700 mr-2'
+        className='accent-yellow-800 rounded mr-2'
       />
       <DownloadButton url={audioUrl} filename={caption} />
       <VolumeButton handleVolume={handleVolume} />

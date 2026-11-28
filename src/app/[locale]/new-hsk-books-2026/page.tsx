@@ -52,6 +52,7 @@ export default async function Page({
   // Book data - update URLs when available
   const books: Book[] = [
     {
+      id: "hsk-1",
       title: t("BookCards.HSK1.Title"),
       image: "/newhskbooks/new-hsk-1.avif",
       fallbackImage: "/newhskbooks/new-hsk-1.png",
@@ -71,7 +72,7 @@ export default async function Page({
         },
         {
           name: t("BookCards.HSK1.Audio"),
-          url: "/new-hsk-audios-2026",
+          url: "/new-hsk-audios-2026#hsk-1",
         },
         {
           name: t("BookCards.HSK1.DownloadTextbookAudio"),
@@ -84,6 +85,7 @@ export default async function Page({
       ],
     },
     {
+      id: "hsk-2",
       title: t("BookCards.HSK2.Title"),
       image: "/newhskbooks/new-hsk-2.avif",
       fallbackImage: "/newhskbooks/new-hsk-2.png",
@@ -103,7 +105,7 @@ export default async function Page({
         },
         {
           name: t("BookCards.HSK2.Audio"),
-          url: "/new-hsk-audios-2026",
+          url: "/new-hsk-audios-2026#hsk-2",
         },
         {
           name: t("BookCards.HSK2.DownloadTextbookAudio"),
@@ -116,6 +118,7 @@ export default async function Page({
       ],
     },
     {
+      id: "hsk-3",
       title: t("BookCards.HSK3.Title"),
       image: "/newhskbooks/new-hsk-3.avif",
       fallbackImage: "/newhskbooks/new-hsk-3.png",
@@ -131,7 +134,7 @@ export default async function Page({
         },
         {
           name: t("BookCards.HSK3.Audio"),
-          url: "/new-hsk-audios-2026",
+          url: "/new-hsk-audios-2026#hsk-3",
         },
         {
           name: t("BookCards.HSK3.DownloadTextbookAudio"),
@@ -144,6 +147,7 @@ export default async function Page({
       ],
     },
     {
+      id: "hsk-4a",
       title: t("BookCards.HSK4a.Title"),
       image: "/newhskbooks/new-hsk-4a.avif",
       fallbackImage: "/newhskbooks/new-hsk-4a.jpg",
@@ -155,7 +159,7 @@ export default async function Page({
         },
         {
           name: t("BookCards.HSK4a.Audio"),
-          url: "/new-hsk-audios-2026",
+          url: "/new-hsk-audios-2026#hsk-4a",
         },
         {
           name: t("BookCards.HSK4a.DownloadTextbookAudio"),
@@ -164,6 +168,7 @@ export default async function Page({
       ],
     },
     {
+      id: "hsk-4b",
       title: t("BookCards.HSK4b.Title"),
       image: "/newhskbooks/new-hsk-4b.avif",
       fallbackImage: "/newhskbooks/new-hsk-4b.jpg",
@@ -175,7 +180,7 @@ export default async function Page({
         },
         {
           name: t("BookCards.HSK4b.Audio"),
-          url: "/new-hsk-audios-2026",
+          url: "/new-hsk-audios-2026#hsk-4b",
         },
         {
           name: t("BookCards.HSK4b.DownloadTextbookAudio"),
@@ -192,21 +197,22 @@ export default async function Page({
         <span className="block mt-4">{t("HeroMessage2")}</span>
       </Hero>
       <section>
-        <h2 className="text-2xl text-black font-medium my-5">
+        <h2 className="text-2xl text-ink font-medium my-5">
           {t("BookCards.Title")}
         </h2>
-        <div className="grid grid-cols-1 gap-4 justify-center sm:gap-6 lg:gap-8 lg:grid-cols-2 xl:grid-cols-3">
+        <ul className="flex flex-col gap-4">
           {books.map((book) => (
-            <BookCard
-              key={book.title}
-              title={book.title}
-              image={book.image}
-              fallbackImage={book.fallbackImage}
-              alt={book.alt}
-              downloadLinks={book.downloadLinks}
-            />
+            <li key={book.title} id={book.id}>
+              <BookCard
+                title={book.title}
+                image={book.image}
+                fallbackImage={book.fallbackImage}
+                alt={book.alt}
+                downloadLinks={book.downloadLinks}
+              />
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
     </>
   );

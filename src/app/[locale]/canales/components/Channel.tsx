@@ -12,11 +12,11 @@ export default function Channel({ channel }: Props) {
       <Link
         href={channel.url}
         target='_blank'
-        className='text-2xl text-blue-600 font-medium no-underline hover:underline hover:text-blue-700'
+        className='text-2xl text-brass-deep font-medium no-underline hover:underline hover:text-[#553409]'
       >
         {channel.name}
       </Link>
-      <p className='text-xl text-black font-normal my-2.5 break-words'>
+      <p className='text-xl text-ink font-normal my-2.5 break-words'>
         {channel.description}
       </p>
       <Categories>
@@ -35,7 +35,7 @@ export default function Channel({ channel }: Props) {
 
 function Categories({ children }: { children: React.ReactNode }) {
   return (
-    <small className='text-lg text-black font-light block mb-1'>
+    <small className='text-lg text-ink font-light block mb-1'>
       {children}
     </small>
   );

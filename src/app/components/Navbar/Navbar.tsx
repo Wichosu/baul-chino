@@ -16,6 +16,7 @@ import { usePathname } from '@/src/i18n/navigation';
 import Image from 'next/image';
 import { LanguageSwitcher } from '../LanguageSwitcher';
 import { KoFiButton } from '../KoFiButton';
+import { SearchProvider, SearchTrigger } from '../Search';
 
 function createNavItemWithContent(
   trigger: string,
@@ -48,33 +49,7 @@ export function Navbar() {
     pathname === href || pathname.startsWith(`${href}/`);
 
   const NavbarItems: NavItem[] = [
-    createNavItemWithContent(t('Hsk'), [
-      createNavContent(
-        '/libros-hsk',
-        t('HskBooks'),
-        t('Descriptions.HskBooks'),
-      ),
-      createNavContent(
-        '/hsk-audios',
-        t('HskAudios'),
-        t('Descriptions.HskAudios'),
-      ),
-      createNavContent(
-        '/hsk-audios-download',
-        t('HskAudiosDownload'),
-        t('Descriptions.HskAudiosDownload'),
-      ),
-      createNavContent(
-        '/hsk-mock-test',
-        t('HskMockTest'),
-        t('Descriptions.HskMockTest'),
-      ),
-      createNavContent(
-        '/mazos-anki',
-        t('AnkiDecks'),
-        t('Descriptions.AnkiDecks'),
-      ),
-    ]),
+    // the new course comes first: it is what the site is about now
     createNavItemWithContent(t('NewHsk'), [
       createNavContent(
         '/new-hsk-books-2026',
@@ -94,6 +69,11 @@ export function Navbar() {
     ]),
     createNavItemWithContent(t('Tools'), [
       createNavContent('/canales', t('Channels'), t('Descriptions.Channels')),
+      createNavContent(
+        '/mazos-anki',
+        t('AnkiDecks'),
+        t('Descriptions.AnkiDecks'),
+      ),
       createNavContent('/hanzi', t('Hanzi'), t('Descriptions.Hanzi')),
       createNavContent(
         '/plantillas',
@@ -106,6 +86,23 @@ export function Navbar() {
         t('Descriptions.TemplateGenerator'),
       ),
     ]),
+    createNavItemWithContent(t('Hsk'), [
+      createNavContent(
+        '/libros-hsk',
+        t('HskBooks'),
+        t('Descriptions.HskBooks'),
+      ),
+      createNavContent(
+        '/hsk-audios',
+        t('HskAudios'),
+        t('Descriptions.HskAudios'),
+      ),
+      createNavContent(
+        '/hsk-mock-test',
+        t('HskMockTest'),
+        t('Descriptions.HskMockTest'),
+      ),
+    ]),
     createNavItemWithContent(t('About'), [
       createNavContent('/about', t('About'), t('Descriptions.About')),
       createNavContent('/roadmap', t('Roadmap'), t('Descriptions.Roadmap')),
@@ -114,59 +111,64 @@ export function Navbar() {
   ];
 
   return (
-    <NavbarRoot>
-      <NavbarList>
-        <NavbarItem>
-          <NavbarLink href='/' current={isCurrent('/')}>
-            <picture className='w-5'>
-              <Image
-                src='/logo.svg'
-                alt={t('LogoAlt')}
-                width={512}
-                height={512}
-                loading='eager'
-                unoptimized
-              />
-            </picture>
-          </NavbarLink>
-        </NavbarItem>
-        {NavbarItems.map((item, index) => (
-          <NavbarItem key={`navitem-${index}`}>
-            {item.type === 'trigger' && (
-              <>
-                <NavbarTrigger
-                  active={item.content.some((link) => isCurrent(link.href))}
-                >
-                  {item.trigger}
-                </NavbarTrigger>
-                <NavbarContent>
-                  {item.content.map((listItem, index) => (
-                    <NavbarListItem
-                      key={`navlistitem-${index}`}
-                      href={listItem.href}
-                      title={listItem.title}
-                      current={isCurrent(listItem.href)}
-                    >
-                      {listItem.description}
-                    </NavbarListItem>
-                  ))}
-                </NavbarContent>
-              </>
-            )}
+    <SearchProvider>
+      <NavbarRoot>
+        <NavbarList>
+          <NavbarItem>
+            <NavbarLink href='/' current={isCurrent('/')}>
+              <picture className='w-5'>
+                <Image
+                  src='/logo.svg'
+                  alt={t('LogoAlt')}
+                  width={512}
+                  height={512}
+                  loading='eager'
+                  unoptimized
+                />
+              </picture>
+            </NavbarLink>
           </NavbarItem>
-        ))}
-        <NavbarItem>
-          <div className='flex h-full items-center'>
-            <LanguageSwitcher />
-          </div>
-        </NavbarItem>
-        <NavbarItem>
-          <KoFiButton />
-        </NavbarItem>
-        <NavbarIndicator />
-      </NavbarList>
-      <NavbarMobile items={NavbarItems} isCurrent={isCurrent} />
-      <NavbarViewport />
-    </NavbarRoot>
+          {NavbarItems.map((item, index) => (
+            <NavbarItem key={`navitem-${index}`}>
+              {item.type === 'trigger' && (
+                <>
+                  <NavbarTrigger
+                    active={item.content.some((link) => isCurrent(link.href))}
+                  >
+                    {item.trigger}
+                  </NavbarTrigger>
+                  <NavbarContent>
+                    {item.content.map((listItem, index) => (
+                      <NavbarListItem
+                        key={`navlistitem-${index}`}
+                        href={listItem.href}
+                        title={listItem.title}
+                        current={isCurrent(listItem.href)}
+                      >
+                        {listItem.description}
+                      </NavbarListItem>
+                    ))}
+                  </NavbarContent>
+                </>
+              )}
+            </NavbarItem>
+          ))}
+          <NavbarItem>
+            <SearchTrigger variant='desktop' />
+          </NavbarItem>
+          <NavbarItem>
+            <div className='flex h-full items-center'>
+              <LanguageSwitcher />
+            </div>
+          </NavbarItem>
+          <NavbarItem>
+            <KoFiButton />
+          </NavbarItem>
+          <NavbarIndicator />
+        </NavbarList>
+          <NavbarMobile items={NavbarItems} isCurrent={isCurrent} />
+          <NavbarViewport />
+      </NavbarRoot>
+    </SearchProvider>
   );
 }

@@ -4,12 +4,11 @@
     "Tools": "Herramientas",
     "AnkiDecks": "Mazos Anki",
     "HskBooks": "Libros HSK",
-    "Hsk": "HSK",
-    "NewHsk": "Nuevo HSK 3.0",
+    "Hsk": "HSK 2.0 (legado)",
+    "NewHsk": "HSK 3.0 (2026)",
     "Channels": "Lista de Canales",
     "Hanzi": "Escritura de Hanzi",
     "HskAudios": "Archivos de Audio HSK",
-    "HskAudiosDownload": "Descarga todos los audios de los libros HSK",
     "HskMockTest": "HSK Mock Test",
     "Templates": "Plantillas",
     "TemplateGenerator": "Generador de Plantillas",
@@ -27,10 +26,9 @@
       "HskBooks": "Descarga los libros HSK del 1 al 6 de manera gratuita",
       "NewHskBooks2026": "Descarga los nuevos libros HSK 3.0 lanzados en 2026",
       "NewHskAudios2026": "Escucha los nuevos audios del HSK 3.0",
-      "Channels": "YouTube channels for learning Mandarin Chinese with various teaching styles",
+      "Channels": "Canales de YouTube para aprender chino mandarín con distintos estilos de enseñanza",
       "Hanzi": "Aprende a escribir caracteres chinos: domina el orden de trazos y descubre sus radicales",
       "HskAudios": "Escucha los audios de los libros HSK Textbook y Workbook de todas las unidades",
-      "HskAudiosDownload": "Descarga todos los audios de los libros HSK Textbook y Workbook",
       "HskMockTest": "Haz un mock test HSK en línea o descárgalo para realizarlo de forma presencial",
       "Templates": "Practica el orden de trazos y radicales con plantillas descargables",
       "TemplateGenerator": "Genera plantillas adaptadas a tu nivel para perfeccionar tu caligrafía",
@@ -54,6 +52,25 @@
     },
     "HeroTitle": "¿Qué es Baúl Chino?",
     "HeroMessage": "Baúl Chino es tu repositorio educativo especializado en la enseñanza del chino mandarín. Ofrecemos material didáctico de calidad para hacer tu aprendizaje más fácil, efectivo y divertido. 好好学习, 天天向上 (¡Estudia con dedicación y mejora cada día!)",
+    "StartHere": {
+      "Title": "Empieza por el HSK 3.0",
+      "Intro": "Los materiales HSK 3.0 de 2026 ya están aquí: libros, audios y mock tests del nivel 1 al 3, además de los libros 4A y 4B con el audio del textbook. Todo lo de abajo sigue el currículum nuevo."
+    },
+    "Levels": {
+      "Title": "Materiales por nivel",
+      "Books": "Libros",
+      "Audio": "Audios",
+      "MockTests": "Mock tests",
+      "WorkbookSoon": "Workbook en camino",
+      "MockSoon": "Mock test en camino"
+    },
+    "Tools": {
+      "Title": "Herramientas y práctica"
+    },
+    "Legacy": {
+      "Title": "HSK 2.0 (legado, niveles 1–6)",
+      "Intro": "Los materiales originales del HSK 2.0 siguen aquí, sin cambios. Si te preparas para el examen tal como era antes de 2026, empieza por aquí."
+    },
     "CardsContainer": {
       "AnkiDecks": {
         "Title": "Mazos Anki HSK 1-4",
@@ -79,6 +96,12 @@
         "Description": "Escucha los nuevos audios HSK 3.0 lanzados en 2026. Currículum actualizado para el aprendizaje moderno del mandarín.",
         "LinkName": "Ir a Nuevos Audios HSK 3.0"
       },
+      "NewHskMockTest2026": {
+        "Title": "Nuevos Mock Tests HSK 3.0 (2026)",
+        "ImgAlt": "Carátula de un mock test del nuevo HSK 3.0",
+        "Description": "Descarga los bundles de mock test HSK 3.0 (2026): examen, respuestas y audio de cada nivel.",
+        "LinkName": "Ir a Mock Tests HSK 3.0"
+      },
       "Channels": {
         "Title": "Canales de Chino",
         "ImgAlt": "Colección de 4 imágenes mostrando canales de YouTube en donde se enseña Chino Mandarín de diferentes formas",
@@ -96,12 +119,6 @@
         "ImgAlt": "Disco del libro de texto hsk 1",
         "Description": "Escucha los audios de las unidades de los libros Textbook y Workbook de todos los HSK",
         "LinkName": "Ir a Audios HSK"
-      },
-      "HskAudiosDownload": {
-        "Title": "Descargar todos los audios de los libros HSK",
-        "ImgAlt": "pendiente",
-        "Description": "Descarga todos los audios de los libros HSK Textbook y Workbook",
-        "LinkName": "Ir a Descargar todos los audios de los libros HSK"
       },
       "HskMockTest": {
         "Title": "Mock Test HSK",
@@ -217,7 +234,7 @@
     },
     "HeroTitle": "Nuevos Libros HSK 3.0",
     "HeroMessage1": "Estos son los nuevos libros HSK 3.0, lanzados en 2026. Descarga gratis, sin anuncios ni cuenta requerida.",
-    "HeroMessage2": "Actualmente tengo disponible el primer libro, pero intentaré subir el resto lo antes posible. Si tienes más libros, por favor compártelos conmigo para que podamos compartirlos con la comunidad.",
+    "HeroMessage2": "Los niveles 1 a 3 incluyen el libro y el cuaderno de ejercicios, los niveles 4A y 4B tienen el libro, y todos los niveles incluyen sus audios. Los niveles superiores están en camino. Si tienes un libro o un audio que me falte, envíamelo y lo añado para todos.",
     "BookCards": {
       "Title": "Libros Disponibles",
       "HSK1": {
@@ -271,7 +288,7 @@
       "Description": "Selección de los mejores canales de YouTube para aprender chino mandarín. Ideal para practicar pronunciación, gramática y vocabulario con contenido auténtico."
     },
     "HeroTitle": "Canales para Aprender Chino Mandarín",
-    "HeroMessage1": "Descubre los mejores canales educativos de YouTube para dominar el mandarín. Filtra por categoría y nivel para encontrar contenido perfecto para tus necesidades.",
+    "HeroMessage1": "Canales educativos de YouTube para dominar el mandarín. Filtra por idioma y tema para encontrar lo que encaja con tu nivel.",
     "HeroMessage2": "Cómo usar: Selecciona tus temas de interés y haz clic en cualquier canal para visitarlo.",
     "Filter": {
       "Title": "Filtros",
@@ -360,27 +377,19 @@
     "HeroTitle": "Escucha los Audios HSK",
     "HeroMessage1": "Buenas, aquí puedes escuchar los audios de los libros HSK Textbook y Workbook. Esta página te ayudará a encontrar los audios de cada unidad y te permitirá practicar o realizar los ejercicios correspondientes. Puedes descargar los audios presionando el botón ⬇️",
     "HeroMessage2": "Si hay algún audio incorrecto o que falte, puedes hacermelo saber a través de las encuestas en esta página o por un email a wichosubuilds@gmail.com",
-    "DownloadButton": "Descargar los audios del libro en un solo archivo zip"
+    "JumpToLevel": "Ir al nivel",
+    "DownloadButton": "Descargar los audios de este libro (ZIP)"
   },
   "NewHskAudios": {
     "Metadata": {
-      "Title": "Nuevos Audios HSK | HSK 3.0 2026 Edition",
-      "Description": "Escucha los audios de los libros HSK Textbook y Workbook para practicar y realizar los ejercicios correspondientes. Perfecto para practicar y mejorar"
+      "Title": "Nuevos Audios HSK 3.0 (2026) | Libro y cuaderno de ejercicios",
+      "Description": "Todos los audios de los libros y cuadernos de ejercicios del nuevo HSK 3.0 (2026), unidad por unidad, con descargas por pista y por libro completo."
     },
     "HeroTitle": "Escucha los nuevos audios HSK 3.0",
-    "HeroMessage1": "Hola, aquí puedes encontrar todos los audios de las unidades de los libros HSK Textbook y Workbook. Esta página tiene como objetivo ayudarte a encontrar los audios de cada unidad y permitirte practicar o hacer el ejercicio correspondiente. Puedes descargar el audio presionando el botón ⬇️",
-    "HeroMessage2": "Si hay algún audio incorrecto o que falte, puedes hacermelo saber a través de las encuestas en esta página o por un email a wichosubuilds@gmail.com",
+    "HeroMessage1": "Todos los audios de los libros y cuadernos de ejercicios del nuevo HSK 3.0 (2026), agrupados por libro y lección. Abre un libro para ver sus lecciones, pulsa el botón de descarga de una pista para guardarla, o el botón ZIP para descargar el libro completo de una vez.",
+    "HeroMessage2": "Si algún audio está mal o falta, avísame mediante las encuestas de este sitio o escribe a wichosubuilds@gmail.com. Gracias.",
+    "JumpToLevel": "Ir al nivel",
     "DownloadAllZip": "Descarga todos los audios (ZIP)"
-  },
-  "HskAudiosDownload": {
-    "Metadata": {
-      "Title": "Descargar Audios HSK | Paquetes de Audio Completos",
-      "Description": "Descarga colecciones completas de archivos de audio HSK en formato ZIP. Todos los audios de los libros de texto y cuadernos organizados por nivel HSK para práctica sin conexión."
-    },
-    "HeroTitle": "Descargar Audios HSK",
-    "HeroMessage": "Descarga paquetes de audio completos para cada nivel HSK. Cada archivo ZIP contiene todas las pistas de audio de los libros de texto y cuadernos, organizados para un fácil acceso y práctica sin conexión.",
-    "SectionTitle": "Descarga todos los audios de un libro HSK",
-    "GoToHskAudios": "Escuchar Audios HSK ahora"
   },
   "HskMockTest": {
     "Metadata": {
@@ -486,7 +495,7 @@
       "Description": "Prueba un mock test HSK 3.0 2026 en línea o descárgalo para probarlo en persona."
     },
     "HeroTitle": "Mock test HSK 3.0 2026 en línea",
-    "HeroMessage1": "Este sitio busca ayudarte a tener una mejor idea de cómo puede ser un examen del nuevo HSK 3.0 2026. Escoge un nivel y examen de tu interés y se abrirá una versión digital interactiva.",
+    "HeroMessage1": "Paquetes descargables del nuevo examen HSK 3.0 (2026): el examen, la clave de respuestas y el audio de cada nivel, siguiendo el currículo del nuevo HSK 3.0.",
     "HeroMessage2": "Los mock test fueron creados basados en el nuevo currículo HSK 3.0 2026. Si tienes algún examen que quieras compartir, por favor contáctame a través de X.",
     "DownloadBundles": "Descarga el paquete HSK 3.0 2026 mock test (examen, respuestas, archivo de audio)"
   },
@@ -544,5 +553,20 @@
       "ClearedTitle": "Todo listo",
       "ClearedMessage": "No queda nada por mostrar."
     }
+  },
+  "Search": {
+    "Title": "Buscar en Baúl Chino",
+    "Open": "Buscar",
+    "Close": "Cerrar búsqueda",
+    "Placeholder": "Busca libros, audios…",
+    "NoResults": "No hay resultados para «{query}».",
+    "Results": "{count, plural, one {# resultado} other {# resultados}}",
+    "GroupHsk3": "HSK 3.0 (2026)",
+    "GroupHsk2": "HSK 2.0 (legado)",
+    "GroupTools": "Herramientas",
+    "GroupPages": "Páginas",
+    "HintMove": "mover",
+    "HintOpen": "abrir",
+    "HintClose": "cerrar"
   }
 }

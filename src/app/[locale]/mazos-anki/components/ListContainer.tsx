@@ -69,11 +69,11 @@ function BlockWrapper({ children }: { children: React.ReactNode }) {
 }
 
 function Title({ children }: { children: string }) {
-  return <h3 className='text-3xl text-black font-medium mt-5'>{children}</h3>;
+  return <h3 className='text-3xl text-ink font-medium mt-5'>{children}</h3>;
 }
 
 function Description({ children }: { children: string }) {
   return (
-    <p className='text-xl text-black font-normal m-0 p-0 mb-5'>{children}</p>
+    <p className='text-xl text-ink font-normal m-0 p-0 mb-5'>{children}</p>
   );
 }

@@ -25,8 +25,9 @@ type AccordionContentProps = {
 };
 
 const themeColors: Record<AllowedThemeColors, string> = {
-  blue: 'bg-blue-100 text-black',
-  yellow: 'bg-yellow-100 text-black',
+  blue: 'bg-brass-tint text-ink',
+  yellow: 'bg-brass-tint text-ink',
+  quiet: 'bg-surface text-ink',
 };
 
 export function AccordionContent({

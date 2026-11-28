@@ -13,7 +13,6 @@ const ROUTES = [
   '/hanzi',
   '/plantillas',
   '/plantillas/generador',
-  '/hsk-audios-download',
   '/support',
   '/about',
   '/roadmap',

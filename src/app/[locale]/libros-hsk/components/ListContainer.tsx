@@ -171,7 +171,7 @@ export default function ListContainer() {
 
   return (
     <section>
-      <h2 className='text-2xl text-black font-medium my-5'>{t('Title')}</h2>
+      <h2 className='text-2xl text-ink font-medium my-5'>{t('Title')}</h2>
       <div className='grid gap-2 justify-center lg:gap-8 lg:grid-cols-2 xl:grid-cols-3'>
         {BookCards.map((card, index) => (
           <Card as='article' key={index}>
