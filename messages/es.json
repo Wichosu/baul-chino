@@ -553,5 +553,20 @@
       "ClearedTitle": "Todo listo",
       "ClearedMessage": "No queda nada por mostrar."
     }
+  },
+  "Search": {
+    "Title": "Buscar en Baúl Chino",
+    "Open": "Buscar",
+    "Close": "Cerrar búsqueda",
+    "Placeholder": "Busca libros, audios…",
+    "NoResults": "No hay resultados para «{query}».",
+    "Results": "{count, plural, one {# resultado} other {# resultados}}",
+    "GroupHsk3": "HSK 3.0 (2026)",
+    "GroupHsk2": "HSK 2.0 (legado)",
+    "GroupTools": "Herramientas",
+    "GroupPages": "Páginas",
+    "HintMove": "mover",
+    "HintOpen": "abrir",
+    "HintClose": "cerrar"
   }
 }

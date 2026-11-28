@@ -16,6 +16,7 @@ import { usePathname } from '@/src/i18n/navigation';
 import Image from 'next/image';
 import { LanguageSwitcher } from '../LanguageSwitcher';
 import { KoFiButton } from '../KoFiButton';
+import { SearchProvider, SearchTrigger } from '../Search';
 
 function createNavItemWithContent(
   trigger: string,
@@ -110,59 +111,64 @@ export function Navbar() {
   ];
 
   return (
-    <NavbarRoot>
-      <NavbarList>
-        <NavbarItem>
-          <NavbarLink href='/' current={isCurrent('/')}>
-            <picture className='w-5'>
-              <Image
-                src='/logo.svg'
-                alt={t('LogoAlt')}
-                width={512}
-                height={512}
-                loading='eager'
-                unoptimized
-              />
-            </picture>
-          </NavbarLink>
-        </NavbarItem>
-        {NavbarItems.map((item, index) => (
-          <NavbarItem key={`navitem-${index}`}>
-            {item.type === 'trigger' && (
-              <>
-                <NavbarTrigger
-                  active={item.content.some((link) => isCurrent(link.href))}
-                >
-                  {item.trigger}
-                </NavbarTrigger>
-                <NavbarContent>
-                  {item.content.map((listItem, index) => (
-                    <NavbarListItem
-                      key={`navlistitem-${index}`}
-                      href={listItem.href}
-                      title={listItem.title}
-                      current={isCurrent(listItem.href)}
-                    >
-                      {listItem.description}
-                    </NavbarListItem>
-                  ))}
-                </NavbarContent>
-              </>
-            )}
+    <SearchProvider>
+      <NavbarRoot>
+        <NavbarList>
+          <NavbarItem>
+            <NavbarLink href='/' current={isCurrent('/')}>
+              <picture className='w-5'>
+                <Image
+                  src='/logo.svg'
+                  alt={t('LogoAlt')}
+                  width={512}
+                  height={512}
+                  loading='eager'
+                  unoptimized
+                />
+              </picture>
+            </NavbarLink>
           </NavbarItem>
-        ))}
-        <NavbarItem>
-          <div className='flex h-full items-center'>
-            <LanguageSwitcher />
-          </div>
-        </NavbarItem>
-        <NavbarItem>
-          <KoFiButton />
-        </NavbarItem>
-        <NavbarIndicator />
-      </NavbarList>
-      <NavbarMobile items={NavbarItems} isCurrent={isCurrent} />
-      <NavbarViewport />
-    </NavbarRoot>
+          {NavbarItems.map((item, index) => (
+            <NavbarItem key={`navitem-${index}`}>
+              {item.type === 'trigger' && (
+                <>
+                  <NavbarTrigger
+                    active={item.content.some((link) => isCurrent(link.href))}
+                  >
+                    {item.trigger}
+                  </NavbarTrigger>
+                  <NavbarContent>
+                    {item.content.map((listItem, index) => (
+                      <NavbarListItem
+                        key={`navlistitem-${index}`}
+                        href={listItem.href}
+                        title={listItem.title}
+                        current={isCurrent(listItem.href)}
+                      >
+                        {listItem.description}
+                      </NavbarListItem>
+                    ))}
+                  </NavbarContent>
+                </>
+              )}
+            </NavbarItem>
+          ))}
+          <NavbarItem>
+            <SearchTrigger variant='desktop' />
+          </NavbarItem>
+          <NavbarItem>
+            <div className='flex h-full items-center'>
+              <LanguageSwitcher />
+            </div>
+          </NavbarItem>
+          <NavbarItem>
+            <KoFiButton />
+          </NavbarItem>
+          <NavbarIndicator />
+        </NavbarList>
+          <NavbarMobile items={NavbarItems} isCurrent={isCurrent} />
+          <NavbarViewport />
+      </NavbarRoot>
+    </SearchProvider>
   );
 }

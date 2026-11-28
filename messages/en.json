@@ -553,5 +553,20 @@
       "ClearedTitle": "All done",
       "ClearedMessage": "Nothing left to show."
     }
+  },
+  "Search": {
+    "Title": "Search Baúl Chino",
+    "Open": "Search",
+    "Close": "Close search",
+    "Placeholder": "Search books, audio…",
+    "NoResults": "No results for “{query}”.",
+    "Results": "{count, plural, one {# result} other {# results}}",
+    "GroupHsk3": "HSK 3.0 (2026)",
+    "GroupHsk2": "HSK 2.0 (legacy)",
+    "GroupTools": "Tools",
+    "GroupPages": "Pages",
+    "HintMove": "move",
+    "HintOpen": "open",
+    "HintClose": "close"
   }
 }
