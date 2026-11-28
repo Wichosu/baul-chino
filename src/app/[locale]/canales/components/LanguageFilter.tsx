@@ -10,9 +10,9 @@ export default function LanguageFilter() {
 
   return (
     <>
-      <h3 className="text-2xl text-black font-medium mb-2.5">
+      <h3 className="text-2xl text-ink font-medium mb-2.5">
         {t('Title')} 
-        { selectedLanguage.length > 0 && <span className="text-lg text-black font-normal ml-2.5">({ selectedLanguage.length })</span> }
+        { selectedLanguage.length > 0 && <span className="text-lg text-ink font-normal ml-2.5">({ selectedLanguage.length })</span> }
       </h3>
       {
         FetchedLanguages.map((language) => (

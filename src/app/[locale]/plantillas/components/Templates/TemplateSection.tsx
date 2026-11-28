@@ -14,7 +14,7 @@ export default function TemplateSection({ children, data }: Props) {
 
   return (
     <>
-      <h2 className='text-3xl text-black font-medium'>{children}</h2>
+      <h2 className='text-3xl text-ink font-medium'>{children}</h2>
       <article
         onTouchStart={hideAnimation}
         onFocus={hideAnimation}

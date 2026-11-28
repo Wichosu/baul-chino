@@ -7,9 +7,9 @@ export default function Downloads() {
 
   return (
     <section>
-      <h3 className='text-2xl text-black font-bold mb-2.5'>{t('Title')}</h3>
-      <p className='text-xl text-black font-normal'>{t('Text')}</p>
-      <small className='text-lg text-black font-light m-0 p-0 block'>
+      <h3 className='text-2xl text-ink font-bold mb-2.5'>{t('Title')}</h3>
+      <p className='text-xl text-ink font-normal'>{t('Text')}</p>
+      <small className='text-lg text-ink font-light m-0 p-0 block'>
         {t('Note')}
       </small>
       <ButtonLink

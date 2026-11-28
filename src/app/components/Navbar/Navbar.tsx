@@ -48,33 +48,7 @@ export function Navbar() {
     pathname === href || pathname.startsWith(`${href}/`);
 
   const NavbarItems: NavItem[] = [
-    createNavItemWithContent(t('Hsk'), [
-      createNavContent(
-        '/libros-hsk',
-        t('HskBooks'),
-        t('Descriptions.HskBooks'),
-      ),
-      createNavContent(
-        '/hsk-audios',
-        t('HskAudios'),
-        t('Descriptions.HskAudios'),
-      ),
-      createNavContent(
-        '/hsk-audios-download',
-        t('HskAudiosDownload'),
-        t('Descriptions.HskAudiosDownload'),
-      ),
-      createNavContent(
-        '/hsk-mock-test',
-        t('HskMockTest'),
-        t('Descriptions.HskMockTest'),
-      ),
-      createNavContent(
-        '/mazos-anki',
-        t('AnkiDecks'),
-        t('Descriptions.AnkiDecks'),
-      ),
-    ]),
+    // the new course comes first: it is what the site is about now
     createNavItemWithContent(t('NewHsk'), [
       createNavContent(
         '/new-hsk-books-2026',
@@ -94,6 +68,11 @@ export function Navbar() {
     ]),
     createNavItemWithContent(t('Tools'), [
       createNavContent('/canales', t('Channels'), t('Descriptions.Channels')),
+      createNavContent(
+        '/mazos-anki',
+        t('AnkiDecks'),
+        t('Descriptions.AnkiDecks'),
+      ),
       createNavContent('/hanzi', t('Hanzi'), t('Descriptions.Hanzi')),
       createNavContent(
         '/plantillas',
@@ -104,6 +83,23 @@ export function Navbar() {
         '/plantillas/generador',
         t('TemplateGenerator'),
         t('Descriptions.TemplateGenerator'),
+      ),
+    ]),
+    createNavItemWithContent(t('Hsk'), [
+      createNavContent(
+        '/libros-hsk',
+        t('HskBooks'),
+        t('Descriptions.HskBooks'),
+      ),
+      createNavContent(
+        '/hsk-audios',
+        t('HskAudios'),
+        t('Descriptions.HskAudios'),
+      ),
+      createNavContent(
+        '/hsk-mock-test',
+        t('HskMockTest'),
+        t('Descriptions.HskMockTest'),
       ),
     ]),
     createNavItemWithContent(t('About'), [

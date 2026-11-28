@@ -17,9 +17,9 @@ export default function CategoriesFilter() {
 
   return (
     <>
-      <h3 className="text-2xl text-black font-medium mb-2.5">
+      <h3 className="text-2xl text-ink font-medium mb-2.5">
         {t('Title')}
-        { selectedCategory.length > 0 && <span className="text-lg text-black font-normal ml-2.5">({ selectedCategory.length })</span> }
+        { selectedCategory.length > 0 && <span className="text-lg text-ink font-normal ml-2.5">({ selectedCategory.length })</span> }
       </h3>
       <div className="hidden lg:block">
         {

@@ -6,7 +6,7 @@ export default function ImageContainer() {
 
   return (
     <section>
-      <h3 className='text-3xl text-black font-medium mb-2.5 mt-5'>
+      <h3 className='text-3xl text-ink font-medium mb-2.5 mt-5'>
         {t('Title')}
       </h3>
       <ImageWrapper>

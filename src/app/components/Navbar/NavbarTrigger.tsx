@@ -16,7 +16,7 @@ export function NavbarTrigger({ children, active }: Props) {
   `;
 
   const iconClassName = `
-    relative top-px w-4 text-black transition-transform duration-200 ease-in 
+    relative top-px w-4 text-ink transition-transform duration-200 ease-in 
     group-data-[state=open]:-rotate-180
   `;
 

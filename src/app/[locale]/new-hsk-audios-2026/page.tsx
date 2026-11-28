@@ -8,6 +8,7 @@ import {
 } from '@/src/app/components/Accordion';
 import { Books } from '@/src/app/constants/newhskaudio2026/newhskaudiocollection';
 import Audio from '@/src/app/components/Audio/Audio';
+import { LevelRail } from '@/src/app/components/LevelRail';
 import { Button } from '@/src/app/components/Button';
 import { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -70,6 +71,16 @@ export default async function Page({
         <span className='block'>{t('HeroMessage1')}</span>
         <span className='block my-4'>{t('HeroMessage2')}</span>
       </Hero>
+      <LevelRail
+        label={t('JumpToLevel')}
+        items={[
+          { name: 'HSK 1', href: '#hsk-1' },
+          { name: 'HSK 2', href: '#hsk-2' },
+          { name: 'HSK 3', href: '#hsk-3' },
+          { name: 'HSK 4A', href: '#hsk-4a' },
+          { name: 'HSK 4B', href: '#hsk-4b' },
+        ]}
+      />
       <AccordionRoot type='multiple' width='full'>
         {Books.map((book, index) => (
           <AccordionItem

@@ -137,11 +137,6 @@ export default function CardsContainer() {
       description: t('HskMockTest.Description'),
       href: 'hsk-mock-test',
     },
-    {
-      title: t('HskAudiosDownload.Title'),
-      description: t('HskAudiosDownload.Description'),
-      href: 'hsk-audios-download',
-    },
   ];
 
   return (

@@ -156,7 +156,7 @@ export default function Filter({
       }}
     >
       <section>
-        <h2 className='inline-block text-3xl text-black font-medium my-2.5 lg:mr-10'>
+        <h2 className='inline-block text-3xl text-ink font-medium my-2.5 lg:mr-10'>
           {t('Title')}
         </h2>
         <button
