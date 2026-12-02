@@ -98,5 +98,35 @@ export const supporters: Supporter[] = [
   },
   {
     name: "Chitatanga",
+  },
+  {
+    name: "Mosquito",
+  },
+  {
+    name: "Mandarins 92",
+  },
+  {
+    name: "Jillian",
+  },
+  {
+    name: "Nhi Tran",
+  },
+  {
+    name: "IM",
+  },
+  {
+    name: "DL",
+  },
+  {
+    name: "博士",
+  },
+  {
+    name: "Lilixiaoyue",
+  },
+  {
+    name: "Cincin.Chueng",
+  },
+  {
+    name: "Helen Tian",
   }
 ];
