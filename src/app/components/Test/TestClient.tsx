@@ -14,7 +14,7 @@ import {
   HandleReadingTrueFalseAnswer,
   HandleReadingMatchImageAnswer,
 } from './Test.types';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 import { ReadingTrueFalse } from '@/src/app/components/Test/ReadingTrueFalse';
 import { ReadingMatchImage } from '@/src/app/components/Test/ReadingMatchImage';
 import { AnswerReviewColumn, ReviewSection } from './AnswerReviewColumn';

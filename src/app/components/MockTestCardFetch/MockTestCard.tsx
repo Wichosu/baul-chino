@@ -3,7 +3,7 @@ import { Card } from '@/src/app/components/Card';
 import { Button } from '@/src/app/components/Button';
 import { EmptyState } from '@/src/app/components/EmptyState/EmptyState';
 import { getTranslations } from 'next-intl/server';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 
 type MockTest = Database['mock_test']['Tables']['mock_test']['Row'];
 type HskLevel = Database['mock_test']['Tables']['hsk_level']['Row'];

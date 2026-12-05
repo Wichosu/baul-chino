@@ -1,7 +1,7 @@
 import type { Database, Json } from '@/src/app/types/database';
 
-// HSK 2.0 mock-test content, moved out of Supabase. Question rows keep the
-// same fields (and order) the test components already expect.
+// HSK 2.0 mock-test content, kept in the repo as static data. Question rows
+// keep the same fields (and order) the test components already expect.
 
 type ListeningTrueFalseRow = Database['mock_test']['Tables']['listening_true_false']['Row'];
 type ListeningMatchImageAudioRow = Database['mock_test']['Tables']['listening_match_image_audio']['Row'];

@@ -8,13 +8,10 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "srv": "ssh srv.us -R 1:localhost:3000",
-    "gen:types": "npx supabase gen types typescript --project-id zhwlbkthwmoteopxiuga --schema public,mock_test > src/app/types/supabase.ts"
+    "srv": "ssh srv.us -R 1:localhost:3000"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",
-    "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.116.0",
     "@tailwindcss/postcss": "^4.3.3",
     "hanzi-writer": "^3.7.3",
     "lucide-react": "^1.45.0",

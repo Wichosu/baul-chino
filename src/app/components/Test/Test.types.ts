@@ -1,4 +1,4 @@
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 
 export type QuestionType =
   | 'listeningTrueFalse'

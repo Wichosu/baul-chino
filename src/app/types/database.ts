@@ -11,9 +11,8 @@ type Table<Row> = {
   Relationships: [];
 };
 
-// Hand-written replacement for the generated Supabase types. Only the tables
-// the mock-test UI reads are described; the property paths match the old file
-// so every `Database[...]` import keeps working.
+// Hand-written database types. Only the tables the mock-test UI reads are
+// described; the property paths match the components' `Database[...]` imports.
 export type Database = {
   mock_test: {
     Tables: {
