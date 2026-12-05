@@ -277,7 +277,17 @@ export const searchEntries: SearchEntry[] = [
     group: 'pages',
     titleKey: 'Navbar.Roadmap',
     descriptionKey: 'Navbar.Descriptions.Roadmap',
-    keywords: ['roadmap', 'plan', 'coming soon', 'proximamente', 'próximamente'],
+    keywords: [
+      'roadmap',
+      'plan',
+      'done',
+      'missing',
+      'coming soon',
+      'hecho',
+      'falta',
+      'proximamente',
+      'próximamente',
+    ],
   },
   {
     id: 'support',
