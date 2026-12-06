@@ -8,6 +8,7 @@
     "NewHsk": "HSK 3.0 (2026)",
     "Channels": "Lista de Canales",
     "Hanzi": "Escritura de Hanzi",
+    "Tones": "Práctica de tonos",
     "HskAudios": "Archivos de Audio HSK",
     "HskMockTest": "HSK Mock Test",
     "Templates": "Plantillas",
@@ -28,6 +29,7 @@
       "NewHskAudios2026": "Escucha los nuevos audios del HSK 3.0",
       "Channels": "Canales de YouTube para aprender chino mandarín con distintos estilos de enseñanza",
       "Hanzi": "Aprende a escribir caracteres chinos: domina el orden de trazos y descubre sus radicales",
+      "Tones": "Escucha las seis vocales en los cinco tonos del mandarín, un clip a la vez",
       "HskAudios": "Escucha los audios de los libros HSK Textbook y Workbook de todas las unidades",
       "HskMockTest": "Haz un mock test HSK en línea o descárgalo para realizarlo de forma presencial",
       "Templates": "Practica el orden de trazos y radicales con plantillas descargables",
@@ -72,6 +74,10 @@
       "Intro": "Los materiales originales del HSK 2.0 siguen aquí, sin cambios. Si te preparas para el examen tal como era antes de 2026, empieza por aquí."
     },
     "CardsContainer": {
+      "Tones": {
+        "Title": "Práctica de tonos",
+        "Description": "Escucha las seis vocales en los cinco tonos del mandarín, un clip a la vez"
+      },
       "AnkiDecks": {
         "Title": "Mazos Anki HSK 1-4",
         "ImgAlt": "Imagen del menú de Anki mostrando una lista de mazos",
@@ -466,6 +472,54 @@
     "Paragraph2": "Esa experiencia me motivó a construir software para ayudar a las personas a aprender Chino Mandarín. Inspirado por otros creadores y sitios web, surgió la idea de Baulchino en enero de 2025. Con el tiempo, he agregado más características y se ha convertido en un proyecto en constante evolución.",
     "Paragraph3": "Si estás construyendo algún software y necesitas algún consejo o quieres compartir tu experiencia, no dudes en contactarme, no cobro por consejo ni nada por le estilo."
   },
+  "Tones": {
+    "Metadata": {
+      "Title": "Práctica de tonos del chino mandarín",
+      "Description": "Escucha las seis vocales a, o, e, i, u y ü en los cinco tonos del mandarín, un clip corto a la vez."
+    },
+    "HeroTitle": "Práctica de tonos",
+    "HeroMessage": "Seis vocales en los cinco tonos del mandarín: treinta clips cortos, una celda a la vez. Elige una celda, escucha y repite.",
+    "Disclaimer": "Cada clip es una sílaba real, así que oirás una consonante antes de la vocal (b-, p-, g- y otras). Esa consonante es intencional: hace que la vocal y su tono se oigan con más claridad.",
+    "Voice": {
+      "Label": "Voz",
+      "Tts": "Voz sintética",
+      "Owner": "Mi voz",
+      "Soon": "Pronto"
+    },
+    "Matrix": {
+      "PlayRow": "Reproducir la fila {vowel}",
+      "StopRow": "Detener la fila {vowel}",
+      "Cell": "{vowel}, {tone}"
+    },
+    "Status": {
+      "Idle": "Elige una celda para escucharla.",
+      "Playing": "Reproduciendo {vowel} · {tone}",
+      "Paused": "En pausa."
+    },
+    "Legend": {
+      "Title": "Los cinco tonos"
+    },
+    "Tone1": {
+      "Name": "Primer tono",
+      "Description": "Alto y sostenido."
+    },
+    "Tone2": {
+      "Name": "Segundo tono",
+      "Description": "Ascendente."
+    },
+    "Tone3": {
+      "Name": "Tercer tono",
+      "Description": "Baja y luego sube."
+    },
+    "Tone4": {
+      "Name": "Cuarto tono",
+      "Description": "Descendente."
+    },
+    "Tone5": {
+      "Name": "Tono neutro",
+      "Description": "Breve y suave; su altura depende del tono anterior."
+    }
+  },
   "Roadmap": {
     "Metadata": {
       "Title": "Lo que Baulchino tiene y lo que le falta",
@@ -495,6 +549,10 @@
         "Title": "Escritura de hanzi",
         "Description": "Práctica de orden de trazos con radicales y un lienzo para escribir caracteres dibujándolos."
       },
+      "TonePractice": {
+        "Title": "Práctica de tonos",
+        "Description": "Seis vocales en los cinco tonos en un reproductor que puedes usar celda a celda."
+      },
       "Templates": {
         "Title": "Plantillas de práctica",
         "Description": "Seis hojas imprimibles (A4 y Carta, 12, 16 y 20 mm) y un generador de cuadrículas personalizadas."
@@ -510,10 +568,6 @@
     },
     "Missing": {
       "Title": "Todavía falta",
-      "TonePractice": {
-        "Title": "Práctica de tonos",
-        "Description": "La primera mitad de la tabla fonética: a, o, e, i, u y ü en los cinco tonos, con reproducción celda por celda."
-      },
       "ConsonantTable": {
         "Title": "Tabla de consonantes y tonos",
         "Description": "La segunda mitad: cada inicial con sus combinaciones de tonos, en el mismo reproductor."

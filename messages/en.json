@@ -8,6 +8,7 @@
     "NewHsk": "HSK 3.0 (2026)",
     "Channels": "Channels",
     "Hanzi": "Hanzi Writing",
+    "Tones": "Tone practice",
     "HskAudios": "HSK Audio Files",
     "HskMockTest": "HSK Mock Test",
     "Templates": "Templates",
@@ -28,6 +29,7 @@
       "NewHskAudios2026": "Listen to the new HSK 3.0 audio files",
       "Channels": "YouTube channels for learning Mandarin Chinese with various teaching styles",
       "Hanzi": "Learn to write Chinese characters: master stroke order and discover radicals",
+      "Tones": "Listen to the six vowels in the five Mandarin tones, one clip at a time",
       "HskAudios": "Listen to HSK audio files from each unit in the HSK textbooks and workbooks",
       "HskMockTest": "Try an online HSK mock test or download it for in person practice",
       "Templates": "Practice stroke order and radicals with downloadable templates",
@@ -72,6 +74,10 @@
       "Intro": "The original HSK 2.0 materials are still here, unchanged. If you are preparing for the exam as it was before 2026, start here."
     },
     "CardsContainer": {
+      "Tones": {
+        "Title": "Tone practice",
+        "Description": "Listen to the six vowels in the five Mandarin tones, one clip at a time"
+      },
       "AnkiDecks": {
         "Title": "Anki Decks HSK 1-4",
         "ImgAlt": "Anki menu showing a deck list",
@@ -466,6 +472,54 @@
     "Paragraph2": "That experience motivated me to build software to help people learn Mandarin. Inspired by other creators and websites, I came up with the idea for Baulchino in January 2025. Over time, I’ve added more features, and it has become a project in constant evolution.",
     "Paragraph3": "If you are building any software and need advice or want to share your experience, feel free to contact me, I don't charge for advice or anything."
   },
+  "Tones": {
+    "Metadata": {
+      "Title": "Mandarin tone practice",
+      "Description": "Listen to the six vowels a, o, e, i, u and ü in the five Mandarin tones, one short clip at a time."
+    },
+    "HeroTitle": "Tone practice",
+    "HeroMessage": "Six vowels across the five Mandarin tones: thirty short clips, one cell at a time. Pick a cell, listen, repeat.",
+    "Disclaimer": "Each clip is a real syllable, so you will hear a consonant before the vowel (b-, p-, g- and so on). That consonant is intentional: it makes the vowel and its tone easier to hear.",
+    "Voice": {
+      "Label": "Voice",
+      "Tts": "Text to speech",
+      "Owner": "My voice",
+      "Soon": "Soon"
+    },
+    "Matrix": {
+      "PlayRow": "Play the {vowel} row",
+      "StopRow": "Stop the {vowel} row",
+      "Cell": "{vowel}, {tone}"
+    },
+    "Status": {
+      "Idle": "Choose a cell to hear it.",
+      "Playing": "Playing {vowel} · {tone}",
+      "Paused": "Paused."
+    },
+    "Legend": {
+      "Title": "The five tones"
+    },
+    "Tone1": {
+      "Name": "First tone",
+      "Description": "High and flat."
+    },
+    "Tone2": {
+      "Name": "Second tone",
+      "Description": "Rising."
+    },
+    "Tone3": {
+      "Name": "Third tone",
+      "Description": "Dips low, then rises."
+    },
+    "Tone4": {
+      "Name": "Fourth tone",
+      "Description": "Falling."
+    },
+    "Tone5": {
+      "Name": "Neutral tone",
+      "Description": "Short and light; its pitch depends on the tone before it."
+    }
+  },
   "Roadmap": {
     "Metadata": {
       "Title": "What Baulchino has and what it still needs",
@@ -495,6 +549,10 @@
         "Title": "Hanzi writing",
         "Description": "Stroke-order practice with radicals, plus a pad to write characters by drawing them."
       },
+      "TonePractice": {
+        "Title": "Tone practice",
+        "Description": "Six vowels across the five tones in a player you can use one cell at a time."
+      },
       "Templates": {
         "Title": "Practice templates",
         "Description": "Six printable sheets (A4 and Letter, 12, 16 and 20 mm) and a generator for custom grids."
@@ -510,10 +568,6 @@
     },
     "Missing": {
       "Title": "Still missing",
-      "TonePractice": {
-        "Title": "Tone practice",
-        "Description": "The first half of the phonetic table: a, o, e, i, u and ü across the five tones, played one cell at a time."
-      },
       "ConsonantTable": {
         "Title": "Consonant and tone table",
         "Description": "The second half: every initial with its tone combinations, in the same player."

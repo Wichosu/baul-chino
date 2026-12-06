@@ -11,6 +11,7 @@ const ROUTES = [
   '/hsk-mock-test',
   '/canales',
   '/hanzi',
+  '/tones',
   '/plantillas',
   '/plantillas/generador',
   '/support',

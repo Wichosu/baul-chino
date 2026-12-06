@@ -193,6 +193,27 @@ export const searchEntries: SearchEntry[] = [
   ),
 
   {
+    id: 'tones',
+    href: '/tones',
+    group: 'tools',
+    titleKey: 'Navbar.Tones',
+    descriptionKey: 'Navbar.Descriptions.Tones',
+    keywords: [
+      'tones',
+      'tonos',
+      'tone',
+      'tono',
+      'pronunciation',
+      'pronunciacion',
+      'pronunciación',
+      'pinyin',
+      'vowels',
+      'vocales',
+      'neutral tone',
+      'tono neutro',
+    ],
+  },
+  {
     id: 'channels',
     href: '/canales',
     group: 'tools',

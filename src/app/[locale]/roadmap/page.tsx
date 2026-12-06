@@ -14,6 +14,7 @@ const doneItems = [
   { key: 'Hsk2Content', href: '/libros-hsk' },
   { key: 'MockTests', href: '/hsk-mock-test' },
   { key: 'Hanzi', href: '/hanzi' },
+  { key: 'TonePractice', href: '/tones' },
   { key: 'Templates', href: '/plantillas' },
   { key: 'Channels', href: '/canales' },
   { key: 'Anki', href: '/mazos-anki' },
@@ -21,7 +22,6 @@ const doneItems = [
 
 // What is not there yet, and how far along it is.
 const missingItems = [
-  { key: 'TonePractice', status: 'in-progress' },
   { key: 'ConsonantTable', status: 'pending' },
   { key: 'WorkbookAudio', status: 'in-progress' },
   { key: 'MoreMockTests', status: 'pending' },
