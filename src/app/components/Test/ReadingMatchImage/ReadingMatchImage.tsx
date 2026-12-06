@@ -5,7 +5,7 @@ import { QuestionSection } from '../QuestionSection';
 import {
   HandleReadingMatchImageAnswer,
 } from '../Test.types';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 

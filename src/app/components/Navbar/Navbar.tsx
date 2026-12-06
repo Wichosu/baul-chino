@@ -68,6 +68,7 @@ export function Navbar() {
       ),
     ]),
     createNavItemWithContent(t('Tools'), [
+      createNavContent('/tones', t('Tones'), t('Descriptions.Tones')),
       createNavContent('/canales', t('Channels'), t('Descriptions.Channels')),
       createNavContent(
         '/mazos-anki',

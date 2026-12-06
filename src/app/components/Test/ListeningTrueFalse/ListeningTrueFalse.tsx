@@ -2,7 +2,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Audio from '@/src/app/components/Audio/Audio';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 import { HandleListeningTrueFalseAnswer } from '../Test.types';
 import { TrueFalseButtons } from '../TrueFalseButtons';
 import { QuestionSection } from '../QuestionSection';

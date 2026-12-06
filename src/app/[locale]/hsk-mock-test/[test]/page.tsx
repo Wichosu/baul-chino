@@ -4,20 +4,13 @@ import { hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/src/i18n/routing';
-import { createClient } from '@/src/app/utils/supabase/server';
+import { mockTests } from '@/src/app/constants/mock-test-legacy/mock-test-legacy';
 import { TestFetch } from '@/src/app/components/Test/TestFetch';
 import { ListeningTrueFalseSkeleton } from '@/src/app/components/Test/ListeningTrueFalse';
 import { TestHero } from '@/src/app/components/Test/TestHero';
 
-//each test page is prerendered at build then revalidated hourly; unknown
-//test ids still render on demand so new tests show up immediately
-export const revalidate = 3600;
-
-export async function generateStaticParams() {
-  const supabase = createClient();
-  const { data } = await supabase.schema('mock_test').from('mock_test').select('id');
-
-  return (data ?? []).map(({ id }) => ({ test: id }));
+export function generateStaticParams() {
+  return mockTests.map(({ id }) => ({ test: id }));
 }
 
 export async function generateMetadata({
@@ -31,16 +24,10 @@ export async function generateMetadata({
     namespace: 'HskMockTest.Metadata',
   });
 
-  const supabase = createClient();
-  const { data } = await supabase
-    .schema('mock_test')
-    .from('mock_test')
-    .select('name')
-    .eq('id', test)
-    .maybeSingle();
+  const mockTest = mockTests.find((entry) => entry.id === test);
 
   return {
-    title: data?.name ?? t('Title'),
+    title: mockTest?.name ?? t('Title'),
     description: t('Description'),
     alternates: {
       canonical: `/hsk-mock-test/${test}`,

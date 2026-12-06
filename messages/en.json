@@ -8,6 +8,7 @@
     "NewHsk": "HSK 3.0 (2026)",
     "Channels": "Channels",
     "Hanzi": "Hanzi Writing",
+    "Tones": "Tone practice",
     "HskAudios": "HSK Audio Files",
     "HskMockTest": "HSK Mock Test",
     "Templates": "Templates",
@@ -28,12 +29,13 @@
       "NewHskAudios2026": "Listen to the new HSK 3.0 audio files",
       "Channels": "YouTube channels for learning Mandarin Chinese with various teaching styles",
       "Hanzi": "Learn to write Chinese characters: master stroke order and discover radicals",
+      "Tones": "Listen to the six vowels in the five Mandarin tones, one clip at a time",
       "HskAudios": "Listen to HSK audio files from each unit in the HSK textbooks and workbooks",
       "HskMockTest": "Try an online HSK mock test or download it for in person practice",
       "Templates": "Practice stroke order and radicals with downloadable templates",
       "TemplateGenerator": "Generate customized templates for targeted practice",
       "About": "Information about the author and Baulchino",
-      "Roadmap": "Future plans for Baulchino",
+      "Roadmap": "What the site already covers and what is still missing",
       "Support": "Ways to support Baulchino",
       "NewHskMockTest2026": "Try the new HSK 3.0 mock test online or download it"
     },
@@ -72,6 +74,10 @@
       "Intro": "The original HSK 2.0 materials are still here, unchanged. If you are preparing for the exam as it was before 2026, start here."
     },
     "CardsContainer": {
+      "Tones": {
+        "Title": "Tone practice",
+        "Description": "Listen to the six vowels in the five Mandarin tones, one clip at a time"
+      },
       "AnkiDecks": {
         "Title": "Anki Decks HSK 1-4",
         "ImgAlt": "Anki menu showing a deck list",
@@ -466,27 +472,118 @@
     "Paragraph2": "That experience motivated me to build software to help people learn Mandarin. Inspired by other creators and websites, I came up with the idea for Baulchino in January 2025. Over time, I’ve added more features, and it has become a project in constant evolution.",
     "Paragraph3": "If you are building any software and need advice or want to share your experience, feel free to contact me, I don't charge for advice or anything."
   },
+  "Tones": {
+    "Metadata": {
+      "Title": "Mandarin tone practice",
+      "Description": "Listen to the six vowels a, o, e, i, u and ü in the five Mandarin tones, one short clip at a time."
+    },
+    "HeroTitle": "Tone practice",
+    "HeroMessage": "Six vowels across the five Mandarin tones: thirty short clips, one cell at a time. Pick a cell, listen, repeat.",
+    "Disclaimer": "Each clip is a real syllable, so you will hear a consonant before the vowel (b-, p-, g- and so on). That consonant is intentional: it makes the vowel and its tone easier to hear.",
+    "Voice": {
+      "Label": "Voice",
+      "Tts": "Text to speech",
+      "Owner": "My voice",
+      "Soon": "Soon"
+    },
+    "Matrix": {
+      "PlayRow": "Play the {vowel} row",
+      "StopRow": "Stop the {vowel} row",
+      "Cell": "{vowel}, {tone}"
+    },
+    "Status": {
+      "Idle": "Choose a cell to hear it.",
+      "Playing": "Playing {vowel} · {tone}",
+      "Paused": "Paused."
+    },
+    "Legend": {
+      "Title": "The five tones"
+    },
+    "Tone1": {
+      "Name": "First tone",
+      "Description": "High and flat."
+    },
+    "Tone2": {
+      "Name": "Second tone",
+      "Description": "Rising."
+    },
+    "Tone3": {
+      "Name": "Third tone",
+      "Description": "Dips low, then rises."
+    },
+    "Tone4": {
+      "Name": "Fourth tone",
+      "Description": "Falling."
+    },
+    "Tone5": {
+      "Name": "Neutral tone",
+      "Description": "Short and light; its pitch depends on the tone before it."
+    }
+  },
   "Roadmap": {
     "Metadata": {
-      "Title": "Future plans for Baulchino",
-      "Description": "Future plans for Baulchino, you can suggest your ideas via email or any of the media icons at the bottom of the page."
+      "Title": "What Baulchino has and what it still needs",
+      "Description": "Everything the site already offers for learning Mandarin and the gaps that are still missing."
     },
-    "Title": "Baulchino Roadmap",
-    "Paragraph": "Here you can find what I'm currently working on and some future plans.",
-    "Card1": {
-      "Title": "HSK Mock Test Simulator",
-      "Paragraph1": "A mock test simulator for the HSK (HSK 1-6) exams. It allows you to practice the HSK exams and get a feel for the format and difficulty of the exams.",
-      "Paragraph2": "I already made some progress with this feature, but I do find it challenging to implement, you can check out my progress in the HSK Mock Test page of this site."
+    "Title": "What the site has and what it's missing",
+    "Paragraph": "An honest list: what you can already use today, and what I still want to add. No promised dates.",
+    "Done": {
+      "Title": "Already on the site",
+      "Hsk3Books": {
+        "Title": "HSK 3.0 books (2026 edition)",
+        "Description": "Textbooks for levels 1 to 4B, with workbooks and writing books for levels 1 to 3."
+      },
+      "Hsk3Audio": {
+        "Title": "HSK 3.0 audio",
+        "Description": "Every track from books 1 to 3, textbook and workbook, plus the 4A and 4B textbooks. Per-book ZIPs included."
+      },
+      "Hsk2Content": {
+        "Title": "HSK 2.0 books and audio",
+        "Description": "The full legacy series: 18 books across levels 1 to 6, with textbook and workbook audio for each."
+      },
+      "MockTests": {
+        "Title": "Mock tests",
+        "Description": "An interactive HSK 1 simulator, plus downloadable HSK 3.0 2026 bundles with the paper, answer key and audio."
+      },
+      "Hanzi": {
+        "Title": "Hanzi writing",
+        "Description": "Stroke-order practice with radicals, plus a pad to write characters by drawing them."
+      },
+      "TonePractice": {
+        "Title": "Tone practice",
+        "Description": "Six vowels across the five tones in a player you can use one cell at a time."
+      },
+      "Templates": {
+        "Title": "Practice templates",
+        "Description": "Six printable sheets (A4 and Letter, 12, 16 and 20 mm) and a generator for custom grids."
+      },
+      "Channels": {
+        "Title": "Channel directory",
+        "Description": "20 YouTube channels for learning Mandarin, filtered by topic and by language of instruction."
+      },
+      "Anki": {
+        "Title": "Anki decks",
+        "Description": "Vocabulary decks for HSK 1 to 4 with pinyin, translation, audio and stroke-order animations."
+      }
     },
-    "Card2": {
-      "Title": "HSK Workbook and Textbook answers",
-      "Paragraph1": "I got a request to submit an answer sheet with all answers from the HSK books. I think it's a good idea and so far only release the PDF file with answers to HSK 1 workbook.",
-      "Paragraph2": "Although I'm interested in eventually making a PDF with answers for every book in the HSK series."
-    },
-    "Card3": {
-      "Title": "Phonetic Table",
-      "Paragraph1": "One of the most requested features and one of my most excited to work on.",
-      "Paragraph2": "The phonetic table will be split in two, first maybe buttons with only vowels and their tones, and then the table with all consonants and their tones."
+    "Missing": {
+      "Title": "Still missing",
+      "ConsonantTable": {
+        "Title": "Consonant and tone table",
+        "Description": "The second half: every initial with its tone combinations, in the same player."
+      },
+      "WorkbookAudio": {
+        "Title": "HSK 4A and 4B workbook audio",
+        "Description": "Textbook audio for both books is up; the workbook tracks are still being prepared."
+      },
+      "MoreMockTests": {
+        "Title": "More mock tests",
+        "Description": "The online simulator only holds one HSK 1 test. The downloadable 3.0 bundles cover more levels but are not interactive yet."
+      },
+      "AnswerKeys": {
+        "Title": "Answer keys",
+        "Description": "Only the HSK 1 workbook has one. The rest of the series still needs its answer sheet."
+      }
     }
   },
   "NewHskMockTest2026": {

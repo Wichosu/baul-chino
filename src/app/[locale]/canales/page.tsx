@@ -1,15 +1,12 @@
 import 'server-only';
 import { Metadata } from 'next';
-import { createClient } from '@/src/app/utils/supabase/server';
+import { categories, channels, languages } from '@/src/app/constants/channels';
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { Hero } from '@/src/app/components/Hero';
 import Filter from './components/Filter';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/src/i18n/routing';
-
-//revalidate at most once an hour so new channels show up without a redeploy
-export const revalidate = 3600;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -49,27 +46,6 @@ export default async function Page({
   setRequestLocale(locale);
 
   const t = await getTranslations('Channels');
-  const supabase = createClient();
-
-  const [categoriesRes, languagesRes, channelsRes] = await Promise.all([
-    supabase.from('category').select('*'),
-    supabase.from('language').select('*'),
-    supabase.from('channel').select(`
-      *,
-      channel_category!inner (
-        category!inner (
-          id,
-          name
-        )
-      ),
-      channel_language!inner (
-        language!inner (
-          id,
-          name
-        )
-      )
-    `),
-  ]);
 
   return (
     <>
@@ -79,9 +55,9 @@ export default async function Page({
         <span style={{ display: 'block' }}>{t('HeroMessage2')}</span>
       </Hero>
       <Filter
-        FetchedCategories={categoriesRes.data ?? []}
-        FetchedLanguages={languagesRes.data ?? []}
-        FetchedChannels={channelsRes.data ?? []}
+        FetchedCategories={categories}
+        FetchedLanguages={languages}
+        FetchedChannels={channels}
       />
     </>
   );

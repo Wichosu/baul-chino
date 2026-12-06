@@ -41,7 +41,7 @@ Plus **About**, **Roadmap** and **Support** pages.
 - **Next.js 16** (App Router) · **React 19** · **TypeScript**
 - **Tailwind CSS v4** + **Radix UI** (accessible primitives wrapped into custom components)
 - **next-intl** — full English/Spanish localization (both locales kept at key parity)
-- **Supabase** (PostgreSQL) for mock-test data · **Cloudflare R2 + CDN** for audio/books
+- Content as typed constants in the repo (channels, HSK 2.0 mock test, templates) · **Cloudflare R2 + CDN** for audio, books and test media
 - Self-hosted on a VPS with Coolify · analytics via Umami + PostHog
 
 ## Running locally
@@ -57,10 +57,9 @@ pnpm dev
 
 Then open http://localhost:3000.
 
-**Disclaimer:** some pages need environment variables (data is fetched from my
-DB and none of my env will be published), so out of the box you can only
-explore part of the site. If you want to make your own version of Baúl Chino
-for whatever purpose, feel free to contact me for details.
+**Disclaimer:** everything runs out of the box — study content lives in the
+repo and media is served from a CDN. If you want to make your own version of
+Baúl Chino for whatever purpose, feel free to contact me for details.
 
 All HSK books, audio and other study material belong to their respective
 publishers and are shared here purely for educational access. If you are a

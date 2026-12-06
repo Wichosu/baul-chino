@@ -12,10 +12,12 @@ export function RoadmapItem({ title, status, children }: Props) {
   const t = useTranslations('Components.RoadmapItem');
 
   return (
-    <Card margin='none' elevation='2'>
-      <li className='text-lg max-w-xl'>
-        <strong className='block text-2xl font-medium my-1'>{title}</strong>
-        {children}
+    <Card as='li' margin='none'>
+      <div className='text-lg flex h-full flex-col'>
+        <strong className='block text-xl font-medium text-ink my-1'>
+          {title}
+        </strong>
+        <div className='text-ink-2'>{children}</div>
         <p className='mt-1'>
           <strong className='font-medium'>{t('CurrentStatus')} </strong>
           {status === 'pending' && (
@@ -30,7 +32,7 @@ export function RoadmapItem({ title, status, children }: Props) {
             <span className='text-success font-medium'>{t('Completed')}</span>
           )}
         </p>
-      </li>
+      </div>
     </Card>
   );
 }

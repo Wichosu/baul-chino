@@ -95,6 +95,11 @@ export default function CardsContainer() {
 
   const tools: Tool[] = [
     {
+      title: t('Tones.Title'),
+      description: t('Tones.Description'),
+      href: '/tones',
+    },
+    {
       title: t('Channels.Title'),
       description: t('Channels.Description'),
       href: 'canales',

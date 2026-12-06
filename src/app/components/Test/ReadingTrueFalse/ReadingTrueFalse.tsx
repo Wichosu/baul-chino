@@ -1,7 +1,7 @@
 'use client';
 import React from 'react';
 import Image from 'next/image';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 import { HandleReadingTrueFalseAnswer } from '../Test.types';
 import { TrueFalseButtons } from '../TrueFalseButtons';
 import { QuestionSection } from '../QuestionSection';

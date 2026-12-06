@@ -1,6 +1,6 @@
 'use client';
 import React from 'react';
-import { Database } from '@/src/app/types/supabase';
+import { Database } from '@/src/app/types/database';
 import Image from 'next/image';
 import Audio from '@/src/app/components/Audio/Audio';
 import { LetterSelect, LETTERS_ABC } from '../LetterSelect';

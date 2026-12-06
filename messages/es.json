@@ -8,6 +8,7 @@
     "NewHsk": "HSK 3.0 (2026)",
     "Channels": "Lista de Canales",
     "Hanzi": "Escritura de Hanzi",
+    "Tones": "Práctica de tonos",
     "HskAudios": "Archivos de Audio HSK",
     "HskMockTest": "HSK Mock Test",
     "Templates": "Plantillas",
@@ -28,12 +29,13 @@
       "NewHskAudios2026": "Escucha los nuevos audios del HSK 3.0",
       "Channels": "Canales de YouTube para aprender chino mandarín con distintos estilos de enseñanza",
       "Hanzi": "Aprende a escribir caracteres chinos: domina el orden de trazos y descubre sus radicales",
+      "Tones": "Escucha las seis vocales en los cinco tonos del mandarín, un clip a la vez",
       "HskAudios": "Escucha los audios de los libros HSK Textbook y Workbook de todas las unidades",
       "HskMockTest": "Haz un mock test HSK en línea o descárgalo para realizarlo de forma presencial",
       "Templates": "Practica el orden de trazos y radicales con plantillas descargables",
       "TemplateGenerator": "Genera plantillas adaptadas a tu nivel para perfeccionar tu caligrafía",
       "About": "Información sobre el autor y Baulchino",
-      "Roadmap": "Planes a futuro de Baulchino",
+      "Roadmap": "Lo que el sitio ya cubre y lo que todavía falta",
       "Support": "Formas de apoyar a Baulchino",
       "NewHskMockTest2026": "Prueba el nuevo mock test HSK 3.0 en línea o descárgalo"
     },
@@ -72,6 +74,10 @@
       "Intro": "Los materiales originales del HSK 2.0 siguen aquí, sin cambios. Si te preparas para el examen tal como era antes de 2026, empieza por aquí."
     },
     "CardsContainer": {
+      "Tones": {
+        "Title": "Práctica de tonos",
+        "Description": "Escucha las seis vocales en los cinco tonos del mandarín, un clip a la vez"
+      },
       "AnkiDecks": {
         "Title": "Mazos Anki HSK 1-4",
         "ImgAlt": "Imagen del menú de Anki mostrando una lista de mazos",
@@ -466,27 +472,118 @@
     "Paragraph2": "Esa experiencia me motivó a construir software para ayudar a las personas a aprender Chino Mandarín. Inspirado por otros creadores y sitios web, surgió la idea de Baulchino en enero de 2025. Con el tiempo, he agregado más características y se ha convertido en un proyecto en constante evolución.",
     "Paragraph3": "Si estás construyendo algún software y necesitas algún consejo o quieres compartir tu experiencia, no dudes en contactarme, no cobro por consejo ni nada por le estilo."
   },
+  "Tones": {
+    "Metadata": {
+      "Title": "Práctica de tonos del chino mandarín",
+      "Description": "Escucha las seis vocales a, o, e, i, u y ü en los cinco tonos del mandarín, un clip corto a la vez."
+    },
+    "HeroTitle": "Práctica de tonos",
+    "HeroMessage": "Seis vocales en los cinco tonos del mandarín: treinta clips cortos, una celda a la vez. Elige una celda, escucha y repite.",
+    "Disclaimer": "Cada clip es una sílaba real, así que oirás una consonante antes de la vocal (b-, p-, g- y otras). Esa consonante es intencional: hace que la vocal y su tono se oigan con más claridad.",
+    "Voice": {
+      "Label": "Voz",
+      "Tts": "Voz sintética",
+      "Owner": "Mi voz",
+      "Soon": "Pronto"
+    },
+    "Matrix": {
+      "PlayRow": "Reproducir la fila {vowel}",
+      "StopRow": "Detener la fila {vowel}",
+      "Cell": "{vowel}, {tone}"
+    },
+    "Status": {
+      "Idle": "Elige una celda para escucharla.",
+      "Playing": "Reproduciendo {vowel} · {tone}",
+      "Paused": "En pausa."
+    },
+    "Legend": {
+      "Title": "Los cinco tonos"
+    },
+    "Tone1": {
+      "Name": "Primer tono",
+      "Description": "Alto y sostenido."
+    },
+    "Tone2": {
+      "Name": "Segundo tono",
+      "Description": "Ascendente."
+    },
+    "Tone3": {
+      "Name": "Tercer tono",
+      "Description": "Baja y luego sube."
+    },
+    "Tone4": {
+      "Name": "Cuarto tono",
+      "Description": "Descendente."
+    },
+    "Tone5": {
+      "Name": "Tono neutro",
+      "Description": "Breve y suave; su altura depende del tono anterior."
+    }
+  },
   "Roadmap": {
     "Metadata": {
-      "Title": "Planes futuros de Baulchino",
-      "Description": "Planes futuros para Baulchino, puedes sugerir tus ideas a través de correo electrónico o cualquier de los iconos de las redes sociales al final de la página."
+      "Title": "Lo que Baulchino tiene y lo que le falta",
+      "Description": "Todo lo que el sitio ya ofrece para aprender mandarín y las cosas que todavía faltan."
     },
-    "Title": "Roadmap de Baulchino",
-    "Paragraph": "Aquí puedes encontrar lo que estoy trabajando actualmente y algunos planes futuros.",
-    "Card1": {
-      "Title": "Simulador de Exámenes HSK",
-      "Paragraph1": "Un simulador para los exámenes HSK (HSK 1-6). Permite practicar los exámenes HSK y obtener una idea del formato y dificultad de los exámenes.",
-      "Paragraph2": "Ya he hecho algunos avances con este módulo, pero lo encuentro desafiante, puedes revisar mi progreso en la página de HSK Mock Test de este sitio."
+    "Title": "Lo que el sitio tiene y lo que le falta",
+    "Paragraph": "Una lista honesta: lo que ya puedes usar hoy y lo que todavía quiero añadir. Sin fechas prometidas.",
+    "Done": {
+      "Title": "Ya está en el sitio",
+      "Hsk3Books": {
+        "Title": "Libros HSK 3.0 (edición 2026)",
+        "Description": "Libros de texto del nivel 1 al 4B, con cuadernos de ejercicios y de escritura del 1 al 3."
+      },
+      "Hsk3Audio": {
+        "Title": "Audios HSK 3.0",
+        "Description": "Todas las pistas de los libros 1 a 3, de texto y de ejercicios, más los libros de texto 4A y 4B. Incluye un ZIP por libro."
+      },
+      "Hsk2Content": {
+        "Title": "Libros y audios HSK 2.0",
+        "Description": "La serie antigua completa: 18 libros del nivel 1 al 6, con audio de libro de texto y de cuaderno para cada uno."
+      },
+      "MockTests": {
+        "Title": "Simulacros de examen",
+        "Description": "Un simulador interactivo de HSK 1 y paquetes descargables del HSK 3.0 2026 con examen, respuestas y audio."
+      },
+      "Hanzi": {
+        "Title": "Escritura de hanzi",
+        "Description": "Práctica de orden de trazos con radicales y un lienzo para escribir caracteres dibujándolos."
+      },
+      "TonePractice": {
+        "Title": "Práctica de tonos",
+        "Description": "Seis vocales en los cinco tonos en un reproductor que puedes usar celda a celda."
+      },
+      "Templates": {
+        "Title": "Plantillas de práctica",
+        "Description": "Seis hojas imprimibles (A4 y Carta, 12, 16 y 20 mm) y un generador de cuadrículas personalizadas."
+      },
+      "Channels": {
+        "Title": "Directorio de canales",
+        "Description": "20 canales de YouTube para aprender mandarín, con filtros por tema y por idioma de enseñanza."
+      },
+      "Anki": {
+        "Title": "Mazos de Anki",
+        "Description": "Mazos de vocabulario del HSK 1 al 4 con pinyin, traducción, audio y animaciones de orden de trazos."
+      }
     },
-    "Card2": {
-      "Title": "Respuestas de los libros de texto HSK",
-      "Paragraph1": "Se me pidió que subiera PDFs con respuestas de todos los libros de texto HSK. Creo que es una buena idea y hasta ahora solo he liberado el archivo PDF con respuestas al workbook HSK 1.",
-      "Paragraph2": "Aunque estoy interesado en eventualmente hacer un PDF con respuestas para cada libro en la serie HSK."
-    },
-    "Card3": {
-      "Title": "Tabla Fonética",
-      "Paragraph1": "Una de las características más solicitadas y una de las que más me gustaría trabajar.",
-      "Paragraph2": "La tabla fonética se dividirá en dos, primero botones con solo vocales y sus tonos, y luego la tabla con todas las consonantes y sus tonos."
+    "Missing": {
+      "Title": "Todavía falta",
+      "ConsonantTable": {
+        "Title": "Tabla de consonantes y tonos",
+        "Description": "La segunda mitad: cada inicial con sus combinaciones de tonos, en el mismo reproductor."
+      },
+      "WorkbookAudio": {
+        "Title": "Audios de los cuadernos 4A y 4B",
+        "Description": "El audio de los libros de texto ya está; las pistas de los cuadernos todavía se están preparando."
+      },
+      "MoreMockTests": {
+        "Title": "Más simulacros",
+        "Description": "El simulador online solo tiene un examen de HSK 1. Los paquetes descargables del 3.0 cubren más niveles, pero aún no son interactivos."
+      },
+      "AnswerKeys": {
+        "Title": "Solucionarios",
+        "Description": "Solo el cuaderno de HSK 1 tiene uno. Al resto de la serie todavía le falta su hoja de respuestas."
+      }
     }
   },
   "NewHskMockTest2026": {
