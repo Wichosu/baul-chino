@@ -186,4 +186,12 @@ export const channels: IChannel[] = [
     channel_category: [{ category: { id: 1, name: "Vida Cotidiana" } }, { category: { id: 2, name: "Lecciones de Chino" } }, { category: { id: 9, name: "Comprehensible Input" } }],
     channel_language: [{ language: { id: 2, name: "Inglés" } }],
   },
+  {
+    id: 21,
+    name: "Chino Mandarín con Alex (ECCLAI)",
+    description: "Sé miembro de mi canal: https://www.youtube.com/@ecclai/join\nSitio web oficial: https://ecclai.com\n\nLibro de texto disponible en Amazon:\nSúpercurso de Chino Mandarín, Libro 1: Vida Cotidiana - Nivel 1&2: Principiante/Básico I\nYa puedes buscar 'Súpercurso de Chino Mandarín' en la tienda Amazon de tu país para conseguir este libro!\nAmazon US: https://amzn.to/3X5csSL\nAmazon ES: https://www.amazon.es/dp/B0D99KCJKJ\nAmazon Kindle MX: https://www.amazon.com.mx/dp/B0D99GR968\n\n¡Hola a todos! Bienvenidos a aprender chino mandarín.\nTenemos muchas cosas interesantes, no solo para el aprendizaje del chino mandarín, sino también sobre la cultura, sociedad, economía, negocios, ... de China. Síguenos en las redes sociales!\n\nClases particulares en línea: favor de escribir a ecclai.email@gmail.com\n\nVersão em português: @ecclai-pt\n\nFacebook: @ecclai\nhttps://www.facebook.com/ecclai/\nInstagram: @ecclai.insta\nTwitter: @ecclai_twit\nE-mail: ecclai.email@gmail.com",
+    url: "https://www.youtube.com/@ecclai",
+    channel_category: [{ category: { id: 2, name: "Lecciones de Chino" } }],
+    channel_language: [{ language: { id: 1, name: "Español" } }],
+  },
 ];
