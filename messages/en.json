@@ -31,15 +31,15 @@
       "Hanzi": "Learn to write Chinese characters: master stroke order and discover radicals",
       "Tones": "Listen to the six vowels in the five Mandarin tones, one clip at a time",
       "HskAudios": "Listen to HSK audio files from each unit in the HSK textbooks and workbooks",
-      "HskMockTest": "Try an online HSK mock test or download it for in person practice",
+      "HskMockTest": "Download HSK 2.0 mock tests; the online simulator is experimental and on hiatus",
       "Templates": "Practice stroke order and radicals with downloadable templates",
       "TemplateGenerator": "Generate customized templates for targeted practice",
       "About": "Information about the author and Baulchino",
       "Roadmap": "What the site already covers and what is still missing",
       "Support": "Ways to support Baulchino",
-      "NewHskMockTest2026": "Try the new HSK 3.0 mock test online or download it"
+      "NewHskMockTest2026": "Download HSK 3.0 mock tests and official sample tests by level"
     },
-    "NewHskMockTest2026": "New HSK 3.0 Mock Test"
+    "NewHskMockTest2026": "New HSK 3.0 Mock Tests"
   },
   "Footer": {
     "Message": "More to come. You can suggest your ideas via the media icons below, choose your favorite and click it to reach me out",
@@ -56,15 +56,14 @@
     "HeroMessage": "Baúl Chino is your go-to resource for learning Mandarin Chinese. We provide high-quality teaching materials to make your language journey smoother, smarter, and more enjoyable. 好好学习, 天天向上 (Study hard, improve every day!)",
     "StartHere": {
       "Title": "Start with HSK 3.0",
-      "Intro": "The 2026 HSK 3.0 materials are here: books, audio and mock tests for levels 1 to 3, plus the 4A and 4B books with their textbook audio. Everything below follows the new curriculum."
+      "Intro": "The 2026 HSK 3.0 materials are here: books, audio, mock tests and official sample tests. Everything below follows the new curriculum."
     },
     "Levels": {
       "Title": "Materials by level",
       "Books": "Books",
       "Audio": "Audio",
       "MockTests": "Mock tests",
-      "WorkbookSoon": "Workbook coming soon",
-      "MockSoon": "Mock test coming soon"
+      "WorkbookSoon": "Workbook coming soon"
     },
     "Tools": {
       "Title": "Tools and practice"
@@ -105,7 +104,7 @@
       "NewHskMockTest2026": {
         "Title": "New HSK 3.0 Mock Tests (2026)",
         "ImgAlt": "Cover of a new HSK 3.0 mock test",
-        "Description": "Download the HSK 3.0 (2026) mock test bundles: exam paper, answer key and audio for each level.",
+        "Description": "Download HSK 3.0 (2026) mock tests and official sample tests: papers, answer keys and audio grouped by level.",
         "LinkName": "Go to HSK 3.0 Mock Tests"
       },
       "Channels": {
@@ -129,7 +128,7 @@
       "HskMockTest": {
         "Title": "HSK Mock Test",
         "ImgAlt": "Image of an HSK 2 mock test cover",
-        "Description": "Download HSK mock test bundles or try one in an online simulation",
+        "Description": "Download HSK 2.0 mock tests; the online simulator is experimental and on hiatus.",
         "LinkName": "Go to HSK Mock Test"
       },
       "Templates": {
@@ -399,11 +398,13 @@
   },
   "HskMockTest": {
     "Metadata": {
-      "Title": "HSK Mock Test Online | HSK Mock Test Download",
-      "Description": "Try an online HSK mock test or download it for in-person practice for free."
+      "Title": "HSK 2.0 Mock Tests & Paused Simulator | Download",
+      "Description": "Download HSK 2.0 mock tests for in-person practice, or try the experimental HSK 1 simulator, currently on hiatus."
     },
-    "HeroTitle": "HSK mock test online",
-    "HeroMessage1": "This page aims to help you get an idea of what an HSK test might be. Pick the HSK level and test you desire, and it will open an interactive digital version of the test. You will be given the results and score when submitting.",
+    "HeroTitle": "HSK 2.0 mock tests and simulator",
+    "HeroMessage1": "Download the HSK 2.0 mock tests below for in-person practice. The online simulator is experimental and incomplete—it contains only one HSK 1 test—and is currently on hiatus.",
+    "SimulatorStatus": "On hiatus",
+    "SimulatorWarning": "The online simulator is experimental and incomplete: it only has one HSK 1 test. It is on hiatus for now, so it will not receive updates and may stop working.",
     "HeroMessage2": "The mock test files were gathered from public resources; some of them are the real exams used back in 2013. If you have a mock test you want to share, please contact me through X.",
     "OnlineSimulator": "Online simulator",
     "ComingSoon": "Coming soon...",
@@ -543,7 +544,7 @@
       },
       "MockTests": {
         "Title": "Mock tests",
-        "Description": "An interactive HSK 1 simulator, plus downloadable HSK 3.0 2026 bundles with the paper, answer key and audio."
+        "Description": "Downloadable HSK 3.0 2026 practice mock tests for HSK 1–4 and official sample tests for HSK 1–9, with answer keys, scripts and audio."
       },
       "Hanzi": {
         "Title": "Hanzi writing",
@@ -577,8 +578,8 @@
         "Description": "Textbook audio for both books is up; the workbook tracks are still being prepared."
       },
       "MoreMockTests": {
-        "Title": "More mock tests",
-        "Description": "The online simulator only holds one HSK 1 test. The downloadable 3.0 bundles cover more levels but are not interactive yet."
+        "Title": "More online mock tests",
+        "Description": "The online simulator only has one HSK 1 test, is incomplete, and is on hiatus. The new HSK 3.0 page now covers downloadable mock and sample tests for HSK 1–9."
       },
       "AnswerKeys": {
         "Title": "Answer keys",
@@ -588,13 +589,28 @@
   },
   "NewHskMockTest2026": {
     "Metadata": {
-      "Title": "HSK 3.0 2026 Mock Test online and for download",
-      "Description": "Try an HSK 3.0 2026 mock test online or download it to practice in person."
+      "Title": "HSK 3.0 (2026) Mock Tests & Sample Tests | Download",
+      "Description": "Download HSK 3.0 (2026) practice mock tests for HSK 1–4 and official sample tests for HSK 1–9, with answer keys, listening scripts and audio."
     },
-    "HeroTitle": "HSK 3.0 2026 mock test online",
-    "HeroMessage1": "Downloadable bundles for the new HSK 3.0 (2026) exam: the exam paper, the answer key and the audio file for each level, following the new HSK 3.0 curriculum.",
-    "HeroMessage2": "The mock tests were created based on the new HSK 3.0 2026 curriculum. If you have any exam you'd like to share, please contact me through X.",
-    "DownloadBundles": "Download the HSK 3.0 2026 mock test bundle (exam, answers, audio file)"
+    "HeroTitle": "HSK 3.0 (2026) mock tests & sample tests",
+    "HeroMessage1": "Download practice mock tests for HSK 1–4 and the official sample tests for HSK 1–9. Each set includes the exam paper, answer key and listening audio where available.",
+    "HeroMessage2": "The HSK 1–4 mock-test papers contain two tests in one PDF. HSK 5–9 include the official sample test, with speaking material where available.",
+    "JumpToLevel": "Jump to a level",
+    "MockTests": "Mock tests",
+    "MockPaperBoth": "Exam paper — Tests 1 and 2 (PDF)",
+    "Test": "Test {number}",
+    "AnswerKey": "Answer key (PDF)",
+    "ListeningScript": "Listening script (PDF)",
+    "MockTestAudio": "Mock test {number} listening audio",
+    "AudioUnavailable": "Listening audio is not available yet.",
+    "DownloadAudio": "Download {caption}",
+    "SampleTest": "Official sample test",
+    "SamplePaper": "Sample paper (PDF)",
+    "SampleListeningAudio": "Sample listening audio",
+    "SpeakingTest": "Speaking test",
+    "SpeakingPaper": "Speaking paper (PDF)",
+    "SpeakingAudio": "Speaking audio",
+    "SpeakingIncluded": "The speaking section is included in the sample paper above."
   },
   "Support": {
     "Metadata": {

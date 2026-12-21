@@ -84,6 +84,12 @@ export const searchEntries: SearchEntry[] = [
       'examen',
       'practice',
       'practicar',
+      'sample',
+      'muestra',
+      'speaking',
+      'oral',
+      'audio',
+      'pdf',
     ],
   },
   ...newHskLevels.flatMap((level): SearchEntry[] => [

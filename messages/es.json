@@ -31,15 +31,15 @@
       "Hanzi": "Aprende a escribir caracteres chinos: domina el orden de trazos y descubre sus radicales",
       "Tones": "Escucha las seis vocales en los cinco tonos del mandarín, un clip a la vez",
       "HskAudios": "Escucha los audios de los libros HSK Textbook y Workbook de todas las unidades",
-      "HskMockTest": "Haz un mock test HSK en línea o descárgalo para realizarlo de forma presencial",
+      "HskMockTest": "Descarga mock tests del HSK 2.0; el simulador en línea es experimental y está en pausa",
       "Templates": "Practica el orden de trazos y radicales con plantillas descargables",
       "TemplateGenerator": "Genera plantillas adaptadas a tu nivel para perfeccionar tu caligrafía",
       "About": "Información sobre el autor y Baulchino",
       "Roadmap": "Lo que el sitio ya cubre y lo que todavía falta",
       "Support": "Formas de apoyar a Baulchino",
-      "NewHskMockTest2026": "Prueba el nuevo mock test HSK 3.0 en línea o descárgalo"
+      "NewHskMockTest2026": "Descarga mock tests y exámenes de muestra oficiales del HSK 3.0 por nivel"
     },
-    "NewHskMockTest2026": "Nuevo Mock Test HSK 3.0"
+    "NewHskMockTest2026": "Nuevos Mock Tests HSK 3.0"
   },
   "Footer": {
     "Message": "Más por venir. Puedes sugerir tus ideas a través de los iconos de las redes sociales, elige tu favorito y haz click para contactarme",
@@ -56,15 +56,14 @@
     "HeroMessage": "Baúl Chino es tu repositorio educativo especializado en la enseñanza del chino mandarín. Ofrecemos material didáctico de calidad para hacer tu aprendizaje más fácil, efectivo y divertido. 好好学习, 天天向上 (¡Estudia con dedicación y mejora cada día!)",
     "StartHere": {
       "Title": "Empieza por el HSK 3.0",
-      "Intro": "Los materiales HSK 3.0 de 2026 ya están aquí: libros, audios y mock tests del nivel 1 al 3, además de los libros 4A y 4B con el audio del textbook. Todo lo de abajo sigue el currículum nuevo."
+      "Intro": "Los materiales HSK 3.0 de 2026 ya están aquí: libros, audios, mock tests y exámenes de muestra oficiales. Todo lo de abajo sigue el currículum nuevo."
     },
     "Levels": {
       "Title": "Materiales por nivel",
       "Books": "Libros",
       "Audio": "Audios",
       "MockTests": "Mock tests",
-      "WorkbookSoon": "Workbook en camino",
-      "MockSoon": "Mock test en camino"
+      "WorkbookSoon": "Workbook en camino"
     },
     "Tools": {
       "Title": "Herramientas y práctica"
@@ -105,7 +104,7 @@
       "NewHskMockTest2026": {
         "Title": "Nuevos Mock Tests HSK 3.0 (2026)",
         "ImgAlt": "Carátula de un mock test del nuevo HSK 3.0",
-        "Description": "Descarga los bundles de mock test HSK 3.0 (2026): examen, respuestas y audio de cada nivel.",
+        "Description": "Descarga mock tests y exámenes de muestra oficiales del HSK 3.0 (2026): exámenes, claves de respuestas y audios agrupados por nivel.",
         "LinkName": "Ir a Mock Tests HSK 3.0"
       },
       "Channels": {
@@ -129,7 +128,7 @@
       "HskMockTest": {
         "Title": "Mock Test HSK",
         "ImgAlt": "Imagen de la caratula de un examen HSK 2",
-        "Description": "Descarga los exámenes HSK o prueba una simulación en línea",
+        "Description": "Descarga mock tests del HSK 2.0; el simulador en línea es experimental y está en pausa.",
         "LinkName": "Ir a Mock Test HSK"
       },
       "Templates": {
@@ -399,11 +398,13 @@
   },
   "HskMockTest": {
     "Metadata": {
-      "Title": "Mock Test HSK en línea y para descargar",
-      "Description": "Prueba un mock test HSK en línea o descárgalo para probarlo en persona."
+      "Title": "Mock tests HSK 2.0 y simulador en pausa | Descargar",
+      "Description": "Descarga mock tests del HSK 2.0 para practicar en persona o prueba el simulador experimental de HSK 1, actualmente en pausa."
     },
-    "HeroTitle": "Mock test HSK en línea",
-    "HeroMessage1": "Este sitio busca ayudarte a tener una mejor idea de cómo puede ser un examen HSK. Escoge un nivel y examen de tu interés y se abrirá una versión digital interactiva. Las respuestas y puntuación aparecen una vez que termines y subas tus respuestas.",
+    "HeroTitle": "Mock tests HSK 2.0 y simulador",
+    "HeroMessage1": "Descarga los mock tests del HSK 2.0 de abajo para practicar en persona. El simulador en línea es experimental e incompleto —solo contiene un examen de HSK 1— y está en pausa.",
+    "SimulatorStatus": "En pausa",
+    "SimulatorWarning": "El simulador en línea es experimental e incompleto: solo tiene un examen de HSK 1. Está en pausa por ahora, así que no recibirá actualizaciones y podría dejar de funcionar.",
     "HeroMessage2": "Los mock test fueron recopilados de recursos públicos; algunos de ellos son exámenes reales aplicados en 2013. Si tienes algún examen que quieras compartir, por favor contáctame a través de X.",
     "OnlineSimulator": "Simulador en línea",
     "ComingSoon": "Proximamente...",
@@ -543,7 +544,7 @@
       },
       "MockTests": {
         "Title": "Simulacros de examen",
-        "Description": "Un simulador interactivo de HSK 1 y paquetes descargables del HSK 3.0 2026 con examen, respuestas y audio."
+        "Description": "Mock tests de práctica descargables del HSK 3.0 2026 para HSK 1–4 y exámenes de muestra oficiales para HSK 1–9, con claves de respuestas, transcripciones y audio."
       },
       "Hanzi": {
         "Title": "Escritura de hanzi",
@@ -577,8 +578,8 @@
         "Description": "El audio de los libros de texto ya está; las pistas de los cuadernos todavía se están preparando."
       },
       "MoreMockTests": {
-        "Title": "Más simulacros",
-        "Description": "El simulador online solo tiene un examen de HSK 1. Los paquetes descargables del 3.0 cubren más niveles, pero aún no son interactivos."
+        "Title": "Más mock tests en línea",
+        "Description": "El simulador en línea solo tiene un examen de HSK 1, está incompleto y en pausa. La nueva página del HSK 3.0 ya reúne mock tests y exámenes de muestra descargables para HSK 1–9."
       },
       "AnswerKeys": {
         "Title": "Solucionarios",
@@ -588,13 +589,28 @@
   },
   "NewHskMockTest2026": {
     "Metadata": {
-      "Title": "Mock Test HSK 3.0 2026 en línea y para descargar",
-      "Description": "Prueba un mock test HSK 3.0 2026 en línea o descárgalo para probarlo en persona."
+      "Title": "Mock tests y exámenes de muestra HSK 3.0 (2026) | Descargar",
+      "Description": "Descarga mock tests de práctica del HSK 3.0 (2026) para HSK 1–4 y exámenes de muestra oficiales para HSK 1–9, con claves de respuestas, transcripciones y audio."
     },
-    "HeroTitle": "Mock test HSK 3.0 2026 en línea",
-    "HeroMessage1": "Paquetes descargables del nuevo examen HSK 3.0 (2026): el examen, la clave de respuestas y el audio de cada nivel, siguiendo el currículo del nuevo HSK 3.0.",
-    "HeroMessage2": "Los mock test fueron creados basados en el nuevo currículo HSK 3.0 2026. Si tienes algún examen que quieras compartir, por favor contáctame a través de X.",
-    "DownloadBundles": "Descarga el paquete HSK 3.0 2026 mock test (examen, respuestas, archivo de audio)"
+    "HeroTitle": "Mock tests y exámenes de muestra HSK 3.0 (2026)",
+    "HeroMessage1": "Descarga mock tests de práctica para HSK 1–4 y los exámenes de muestra oficiales para HSK 1–9. Cada conjunto incluye el examen, la clave de respuestas y el audio de comprensión auditiva cuando está disponible.",
+    "HeroMessage2": "Los exámenes de mock test de HSK 1–4 contienen dos tests en un solo PDF. Los niveles HSK 5–9 incluyen el examen de muestra oficial y, cuando corresponde, material de expresión oral.",
+    "JumpToLevel": "Ir a un nivel",
+    "MockTests": "Mock tests",
+    "MockPaperBoth": "Examen — Tests 1 y 2 (PDF)",
+    "Test": "Test {number}",
+    "AnswerKey": "Clave de respuestas (PDF)",
+    "ListeningScript": "Transcripción del audio (PDF)",
+    "MockTestAudio": "Audio de comprensión auditiva del mock test {number}",
+    "AudioUnavailable": "El audio de comprensión auditiva todavía no está disponible.",
+    "DownloadAudio": "Descargar {caption}",
+    "SampleTest": "Examen de muestra oficial",
+    "SamplePaper": "Examen de muestra (PDF)",
+    "SampleListeningAudio": "Audio de comprensión auditiva del examen de muestra",
+    "SpeakingTest": "Prueba de expresión oral",
+    "SpeakingPaper": "Examen de expresión oral (PDF)",
+    "SpeakingAudio": "Audio de expresión oral",
+    "SpeakingIncluded": "La sección de expresión oral está incluida en el examen de muestra de arriba."
   },
   "Support": {
     "Metadata": {
