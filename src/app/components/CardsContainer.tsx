@@ -75,21 +75,23 @@ export default function CardsContainer() {
     label: h('Levels.Audio'),
     href: `/new-hsk-audios-2026#${id}`,
   });
-  const mock = { label: h('Levels.MockTests'), href: '/new-hsk-mock-test-2026' };
+  const mock = (id: string) => ({
+    label: h('Levels.MockTests'),
+    href: `/new-hsk-mock-test-2026#${id}`,
+  });
   const workbookSoon = { label: h('Levels.WorkbookSoon') };
-  const mockSoon = { label: h('Levels.MockSoon') };
 
   const levels: Level[] = [
-    { name: 'HSK 1', items: [books('hsk-1'), audio('hsk-1'), mock] },
-    { name: 'HSK 2', items: [books('hsk-2'), audio('hsk-2'), mock] },
-    { name: 'HSK 3', items: [books('hsk-3'), audio('hsk-3'), mock] },
+    { name: 'HSK 1', items: [books('hsk-1'), audio('hsk-1'), mock('hsk-1')] },
+    { name: 'HSK 2', items: [books('hsk-2'), audio('hsk-2'), mock('hsk-2')] },
+    { name: 'HSK 3', items: [books('hsk-3'), audio('hsk-3'), mock('hsk-3')] },
     {
       name: 'HSK 4A',
-      items: [books('hsk-4a'), audio('hsk-4a'), workbookSoon, mockSoon],
+      items: [books('hsk-4a'), audio('hsk-4a'), workbookSoon, mock('hsk-4')],
     },
     {
       name: 'HSK 4B',
-      items: [books('hsk-4b'), audio('hsk-4b'), workbookSoon, mockSoon],
+      items: [books('hsk-4b'), audio('hsk-4b'), workbookSoon, mock('hsk-4')],
     },
   ];
 

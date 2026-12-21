@@ -4,6 +4,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/src/i18n/routing";
+import { TriangleAlert } from "lucide-react";
 import { Hero } from "@/src/app/components/Hero";
 import { Card } from "@/src/app/components/Card";
 import { Button } from "@/src/app/components/Button";
@@ -63,7 +64,22 @@ export default async function Page({
         <span className="block mt-4">{t("HeroMessage2")}</span>
       </Hero>
       <section>
-        <h2 className="text-3xl font-medium">{t("OnlineSimulator")}</h2>
+        <div className="flex flex-wrap items-center gap-3 mb-3">
+          <h2 className="text-3xl font-medium">{t("OnlineSimulator")}</h2>
+          <span className="inline-flex items-center rounded-full border border-brass bg-brass-tint px-3 py-1 text-base font-medium text-brass-deep">
+            {t("SimulatorStatus")}
+          </span>
+        </div>
+        <aside
+          role="note"
+          className="mb-6 flex max-w-[var(--measure)] items-start gap-3 rounded-xl border border-line bg-brass-tint p-4 text-lg text-ink"
+        >
+          <TriangleAlert
+            aria-hidden="true"
+            className="mt-1 size-5 shrink-0 text-brass-deep"
+          />
+          <span>{t("SimulatorWarning")}</span>
+        </aside>
         <div className="flex flex-wrap justify-center">
           <React.Suspense fallback={<CardSkeleton height="xs" />}>
             <MockTestCardFetch />

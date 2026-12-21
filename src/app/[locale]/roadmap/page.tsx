@@ -12,7 +12,7 @@ const doneItems = [
   { key: 'Hsk3Books', href: '/new-hsk-books-2026' },
   { key: 'Hsk3Audio', href: '/new-hsk-audios-2026' },
   { key: 'Hsk2Content', href: '/libros-hsk' },
-  { key: 'MockTests', href: '/hsk-mock-test' },
+  { key: 'MockTests', href: '/new-hsk-mock-test-2026' },
   { key: 'Hanzi', href: '/hanzi' },
   { key: 'TonePractice', href: '/tones' },
   { key: 'Templates', href: '/plantillas' },
