@@ -9,9 +9,16 @@ import { AudioStatus, Translation } from './Audio.types';
 type Props = {
   caption: string;
   audioUrl: string;
+  downloadFilename?: string;
+  downloadLabel?: string;
 };
 
-export default function Audio({ caption, audioUrl }: Props) {
+export default function Audio({
+  caption,
+  audioUrl,
+  downloadFilename,
+  downloadLabel,
+}: Props) {
   const audioRef = React.useRef<HTMLAudioElement>(null!);
   const [audioStatus, setAudioStatus] = React.useState<AudioStatus>('loading');
   const [audioTimeTracker, setAudioTimeTracker] = React.useState(0);
@@ -162,6 +169,8 @@ export default function Audio({ caption, audioUrl }: Props) {
         audioTimeTracker={audioTimeTracker}
         audioUrl={audioUrl}
         caption={caption}
+        downloadFilename={downloadFilename}
+        downloadLabel={downloadLabel}
         currentTime={currentTime}
         duration={duration}
         handlePlayButtonClick={handlePlayButtonClick}
@@ -177,6 +186,8 @@ export default function Audio({ caption, audioUrl }: Props) {
         audioTimeTracker={audioTimeTracker}
         audioUrl={audioUrl}
         caption={caption}
+        downloadFilename={downloadFilename}
+        downloadLabel={downloadLabel}
         currentTime={currentTime}
         duration={duration}
         handlePlayButtonClick={handlePlayButtonClick}

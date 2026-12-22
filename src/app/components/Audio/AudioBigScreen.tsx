@@ -10,6 +10,8 @@ import { AudioStatus, Translation } from './Audio.types';
 
 type Props = {
   caption: string;
+  downloadFilename?: string;
+  downloadLabel?: string;
   currentTime: string;
   duration: string;
   handlePlayButtonClick: () => void;
@@ -31,6 +33,8 @@ export default function AudioBigScreen({
   handlePlayButtonClick,
   audioStatus,
   caption,
+  downloadFilename,
+  downloadLabel,
   currentTime,
   duration,
   audioDuration,
@@ -92,7 +96,11 @@ export default function AudioBigScreen({
         onKeyUp={handleKeyRelease}
         className='accent-yellow-800 rounded mr-2'
       />
-      <DownloadButton url={audioUrl} filename={caption} />
+      <DownloadButton
+        url={audioUrl}
+        filename={downloadFilename ?? caption}
+        aria-label={downloadLabel}
+      />
       <VolumeButton handleVolume={handleVolume} />
     </figure>
   );

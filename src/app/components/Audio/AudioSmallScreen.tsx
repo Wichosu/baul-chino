@@ -6,6 +6,8 @@ import { VisuallyHidden } from '@/src/app/components/VisuallyHidden';
 
 type Props = {
   caption: string;
+  downloadFilename?: string;
+  downloadLabel?: string;
   currentTime: string;
   duration: string;
   handlePlayButtonClick: () => void;
@@ -24,6 +26,8 @@ type Props = {
 
 export default function AudioSmallScreen({
   caption,
+  downloadFilename,
+  downloadLabel,
   currentTime,
   duration,
   handlePlayButtonClick,
@@ -83,7 +87,11 @@ export default function AudioSmallScreen({
           onKeyDown={handleKeyRelease}
           className='accent-yellow-800 mx-2'
         />
-        <DownloadButton url={audioUrl} filename={caption} />
+        <DownloadButton
+          url={audioUrl}
+          filename={downloadFilename ?? caption}
+          aria-label={downloadLabel}
+        />
       </div>
     </figure>
   );
