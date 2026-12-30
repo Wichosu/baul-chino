@@ -128,5 +128,8 @@ export const supporters: Supporter[] = [
   },
   {
     name: "Helen Tian",
-  }
+  },
+  {
+    name: "tap-toon",
+  },
 ];
