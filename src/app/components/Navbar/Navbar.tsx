@@ -62,6 +62,11 @@ export function Navbar() {
         t('Descriptions.NewHskAudios2026'),
       ),
       createNavContent(
+        '/new-hsk-videos-2026',
+        t('NewHskVideos2026'),
+        t('Descriptions.NewHskVideos2026'),
+      ),
+      createNavContent(
         '/new-hsk-mock-test-2026',
         t('NewHskMockTest2026'),
         t('Descriptions.NewHskMockTest2026'),

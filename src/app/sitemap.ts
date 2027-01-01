@@ -19,6 +19,7 @@ const ROUTES = [
   '/roadmap',
   '/new-hsk-books-2026',
   '/new-hsk-audios-2026',
+  '/new-hsk-videos-2026',
   '/new-hsk-mock-test-2026',
 ];
 
