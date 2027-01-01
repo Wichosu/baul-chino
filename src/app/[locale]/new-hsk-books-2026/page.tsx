@@ -75,6 +75,10 @@ export default async function Page({
           url: "/new-hsk-audios-2026#hsk-1",
         },
         {
+          name: t("BookCards.WatchBonusVideos"),
+          url: "/new-hsk-videos-2026#hsk-1",
+        },
+        {
           name: t("BookCards.HSK1.DownloadTextbookAudio"),
           url: "https://cdn.baulchino.com/new-hsk-books-audios/HSK-1-textbook-audio-files.zip",
         },
@@ -108,6 +112,10 @@ export default async function Page({
           url: "/new-hsk-audios-2026#hsk-2",
         },
         {
+          name: t("BookCards.WatchBonusVideos"),
+          url: "/new-hsk-videos-2026#hsk-2",
+        },
+        {
           name: t("BookCards.HSK2.DownloadTextbookAudio"),
           url: "https://cdn.baulchino.com/new-hsk-books-audios/HSK-2-textbook-audio-files.zip",
         },
@@ -137,6 +145,10 @@ export default async function Page({
           url: "/new-hsk-audios-2026#hsk-3",
         },
         {
+          name: t("BookCards.WatchBonusVideos"),
+          url: "/new-hsk-videos-2026#hsk-3",
+        },
+        {
           name: t("BookCards.HSK3.DownloadTextbookAudio"),
           url: "https://cdn.baulchino.com/new-hsk-books-audios/HSK-3-textbook-audio-files.zip",
         },
@@ -162,6 +174,10 @@ export default async function Page({
           url: "/new-hsk-audios-2026#hsk-4a",
         },
         {
+          name: t("BookCards.WatchBonusVideos"),
+          url: "/new-hsk-videos-2026#hsk-4a",
+        },
+        {
           name: t("BookCards.HSK4a.DownloadTextbookAudio"),
           url: "https://cdn.baulchino.com/new-hsk-books-audios/HSK-4a-textbook-audio-files.zip",
         },
@@ -181,6 +197,10 @@ export default async function Page({
         {
           name: t("BookCards.HSK4b.Audio"),
           url: "/new-hsk-audios-2026#hsk-4b",
+        },
+        {
+          name: t("BookCards.WatchBonusVideos"),
+          url: "/new-hsk-videos-2026#hsk-4b",
         },
         {
           name: t("BookCards.HSK4b.DownloadTextbookAudio"),

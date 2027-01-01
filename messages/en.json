@@ -18,6 +18,7 @@
     "Support": "Support Baulchino",
     "NewHskBooks2026": "New HSK 3.0 Books",
     "NewHskAudios2026": "New HSK 3.0 Audios",
+    "NewHskVideos2026": "New HSK 3.0 Videos",
     "LogoAlt": "Baul chino logo, it's a close treasure chest, european style with brown and silver colors",
     "OpenMenu": "Open menu",
     "CloseMenu": "Close menu",
@@ -27,6 +28,7 @@
       "HskBooks": "Download HSK books (HSK 1-6) for free",
       "NewHskBooks2026": "Download the new HSK 3.0 books released in 2026",
       "NewHskAudios2026": "Listen to the new HSK 3.0 audio files",
+      "NewHskVideos2026": "Watch the bonus videos for the new HSK 3.0 books",
       "Channels": "YouTube channels for learning Mandarin Chinese with various teaching styles",
       "Hanzi": "Learn to write Chinese characters: master stroke order and discover radicals",
       "Tones": "Listen to the six vowels in the five Mandarin tones, one clip at a time",
@@ -62,6 +64,7 @@
       "Title": "Materials by level",
       "Books": "Books",
       "Audio": "Audio",
+      "Videos": "Videos",
       "MockTests": "Mock tests",
       "WorkbookSoon": "Workbook coming soon"
     },
@@ -242,6 +245,7 @@
     "HeroMessage2": "Levels 1 to 3 include the textbook and the workbook, levels 4A and 4B have the textbook, and every level has its audio. Higher levels are on the way. If you have a book or an audio file I am missing, send it over and I will add it for everyone.",
     "BookCards": {
       "Title": "Available Books",
+      "WatchBonusVideos": "Watch Bonus Videos",
       "HSK1": {
         "Title": "New HSK 3.0 Level 1",
         "Alt": "Cover of New HSK 3.0 Level 1 book",
@@ -395,6 +399,18 @@
     "HeroMessage2": "If an audio is wrong or missing, tell me through the surveys on this site or email wichosubuilds@gmail.com. Thank you.",
     "JumpToLevel": "Jump to level",
     "DownloadAllZip": "Download all audio files (ZIP)"
+  },
+  "NewHskVideos2026": {
+    "Metadata": {
+      "Title": "New HSK 3.0 Bonus Videos 2026 | Watch Online",
+      "Description": "Watch the bonus videos for the new HSK 3.0 books released in 2026, organized by level and lesson. Free, no account required."
+    },
+    "HeroTitle": "New HSK 3.0 Bonus Videos",
+    "HeroMessage1": "Watch the bonus videos for each level, lesson by lesson, right here on the page.",
+    "HeroMessage2": "They are extra material for the books available on the HSK 3.0 books page.",
+    "BooksLink": "Open the book downloads",
+    "JumpToLevel": "Jump to level",
+    "Lesson": "Lesson {number}"
   },
   "HskMockTest": {
     "Metadata": {
